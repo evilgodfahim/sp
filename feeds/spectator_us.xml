@@ -4,10 +4,42 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 23:31:44 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 05:17:33 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 23:31:44 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 05:17:33 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Opening a bottle with… Angela Hartnett]]></title>
+            <description><![CDATA[By Amy Rose Everett]]></description>
+            <link>https://spectator.com/article/opening-a-bottle-with-angela-hartnett/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/opening-a-bottle-with-angela-hartnett/?edition=us</guid>
+            <dc:creator><![CDATA[Amy Rose Everett]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 05:17:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Japanese food is overrated]]></title>
+            <description><![CDATA[By Philip Patrick]]></description>
+            <link>https://spectator.com/article/japanese-food-is-overrated/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/japanese-food-is-overrated/?edition=us</guid>
+            <dc:creator><![CDATA[Philip Patrick]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 05:17:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The narcissism of democracy]]></title>
+            <description><![CDATA[By Chilton Williamson, Jr.]]></description>
+            <link>https://spectator.com/article/narcissism-democracy-prejudices/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/narcissism-democracy-prejudices/?edition=us</guid>
+            <dc:creator><![CDATA[Chilton Williamson, Jr.]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 05:17:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The grubby truth about the Jensen Huang affair]]></title>
+            <description><![CDATA[By Spectator Editorial]]></description>
+            <link>https://spectator.com/article/grubby-truth-jensen-huang-affair/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/grubby-truth-jensen-huang-affair/?edition=us</guid>
+            <dc:creator><![CDATA[Spectator Editorial]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 05:17:33 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Bringing Concorde to the dinner table]]></title>
             <description><![CDATA[By Peter Howarth]]></description>
@@ -3991,38 +4023,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/why-dont-you-know-about-lavell-crawford/?edition=us</guid>
             <dc:creator><![CDATA[Jesse Longman]]></dc:creator>
             <pubDate>Sat, 10 Oct 2026 03:29:34 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump: ‘I resurrected Columbus’]]></title>
-            <description><![CDATA[By Cockburn]]></description>
-            <link>https://spectator.com/article/trump-i-resurrected-columbus-cockburn-diary-10-09-26/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/trump-i-resurrected-columbus-cockburn-diary-10-09-26/?edition=us</guid>
-            <dc:creator><![CDATA[Cockburn]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 23:43:38 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Live-streaming an execution is grotesque]]></title>
-            <description><![CDATA[By Jawad Iqbal]]></description>
-            <link>https://spectator.com/article/live-streaming-an-execution-is-grotesque/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/live-streaming-an-execution-is-grotesque/?edition=us</guid>
-            <dc:creator><![CDATA[Jawad Iqbal]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 19:55:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Where is James Talarico?]]></title>
-            <description><![CDATA[By Neal Pollack]]></description>
-            <link>https://spectator.com/article/where-is-james-talarico/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/where-is-james-talarico/?edition=us</guid>
-            <dc:creator><![CDATA[Neal Pollack]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 19:55:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The execution will be televised]]></title>
-            <description><![CDATA[By Freddy Gray]]></description>
-            <link>https://spectator.com/article/the-execution-will-be-televised/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-execution-will-be-televised/?edition=us</guid>
-            <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
-            <pubDate>Fri, 09 Oct 2026 19:55:33 GMT</pubDate>
         </item>
     </channel>
 </rss>

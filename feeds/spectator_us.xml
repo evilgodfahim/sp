@@ -4,10 +4,74 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 15:33:59 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 22:54:53 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The right has a woman problem]]></title>
+            <description><![CDATA[By Pedro L. Gonzalez]]></description>
+            <link>https://spectator.com/article/right-woman-problem-lindsay-clancy/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/right-woman-problem-lindsay-clancy/?edition=us</guid>
+            <dc:creator><![CDATA[Pedro L. Gonzalez]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Did you really think MAGA was dead?]]></title>
+            <description><![CDATA[By Roger Kimball]]></description>
+            <link>https://spectator.com/article/really-think-maga-dead-post-midterms/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/really-think-maga-dead-post-midterms/?edition=us</guid>
+            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[America is turning its entrepreneurs into emperors]]></title>
+            <description><![CDATA[Huang loose]]></description>
+            <link>https://spectator.com/article/america-turning-entrepreneurs-emperors-jensen-huang/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/america-turning-entrepreneurs-emperors-jensen-huang/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Geoffrey Cain]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[At 75, I have become a Trotskyist again]]></title>
+            <description><![CDATA[Return of the revolutionary]]></description>
+            <link>https://spectator.com/article/at-75-i-have-become-a-trotskyist-again/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/at-75-i-have-become-a-trotskyist-again/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Peter Hitchens]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Help! I’ve been denied Mounjaro]]></title>
+            <description><![CDATA[By Prue Leith]]></description>
+            <link>https://spectator.com/article/help-ive-been-denied-mounjaro/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/help-ive-been-denied-mounjaro/?edition=us</guid>
+            <dc:creator><![CDATA[Prue Leith]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How terror killed the European Christmas market]]></title>
+            <description><![CDATA[By Tom Slater]]></description>
+            <link>https://spectator.com/article/how-terror-killed-the-christmas-market/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-terror-killed-the-christmas-market/?edition=us</guid>
+            <dc:creator><![CDATA[Tom Slater]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Jensen Huang hearing signified very little]]></title>
+            <description><![CDATA[By Freddy Gray]]></description>
+            <link>https://spectator.com/article/the-jensen-huang-hearing-signified-very-little/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-jensen-huang-hearing-signified-very-little/?edition=us</guid>
+            <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why weren’t Biden or Kamala cool enough for Chicken Shop Date?]]></title>
+            <description><![CDATA[By Cockburn]]></description>
+            <link>https://spectator.com/article/biden-kamala-cool-enough-chicken-shop-date-amelia-dimoldenberg-12-04-26/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/biden-kamala-cool-enough-chicken-shop-date-amelia-dimoldenberg-12-04-26/?edition=us</guid>
+            <dc:creator><![CDATA[Cockburn]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Why Roman wine tastes better]]></title>
             <description><![CDATA[By Roger Kimball]]></description>
@@ -3959,70 +4023,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/must-charles-spencer-keep-harking-back-to-his-address-at-dianas-funeral/?edition=us</guid>
             <dc:creator><![CDATA[Ysenda Maxtone Graham]]></dc:creator>
             <pubDate>Fri, 16 Oct 2026 07:42:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What the Odyssey means to America]]></title>
-            <description><![CDATA[By Peter Wood]]></description>
-            <link>https://spectator.com/article/odyssey-adaptations-translations-jack-london/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/odyssey-adaptations-translations-jack-london/?edition=us</guid>
-            <dc:creator><![CDATA[Peter Wood]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 02:22:38 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The top five things Paul Krugman has gotten wrong]]></title>
-            <description><![CDATA[By Cockburn]]></description>
-            <link>https://spectator.com/article/the-top-five-things-paul-krugman-has-gotten-wrong/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-top-five-things-paul-krugman-has-gotten-wrong/?edition=us</guid>
-            <dc:creator><![CDATA[Cockburn]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 23:27:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Wildfire apocalypse, not]]></title>
-            <description><![CDATA[By Steve Milloy]]></description>
-            <link>https://spectator.com/article/wildfire-apocalypse-not/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/wildfire-apocalypse-not/?edition=us</guid>
-            <dc:creator><![CDATA[Steve Milloy]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 20:44:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Has Trump changed sides on Ukraine?]]></title>
-            <description><![CDATA[By Owen Matthews]]></description>
-            <link>https://spectator.com/article/has-trump-changed-sides/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/has-trump-changed-sides/?edition=us</guid>
-            <dc:creator><![CDATA[Owen Matthews]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 20:44:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Revealed: NATO’s plan to combat Russia]]></title>
-            <description><![CDATA[By Simon Diggins]]></description>
-            <link>https://spectator.com/article/revealed-natos-plan-to-combat-russia/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/revealed-natos-plan-to-combat-russia/?edition=us</guid>
-            <dc:creator><![CDATA[Simon Diggins]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 17:30:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why did my mother go mad?]]></title>
-            <description><![CDATA[Dolce Vita]]></description>
-            <link>https://spectator.com/article/why-did-my-mother-go-mad/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-did-my-mother-go-mad/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
-            <dc:creator><![CDATA[Nicholas Farrell]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 12:19:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The world’s greatest hotel is being ruined by influencers]]></title>
-            <description><![CDATA[Best life]]></description>
-            <link>https://spectator.com/article/the-worlds-greatest-hotel-is-being-ruined-by-influencers/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-worlds-greatest-hotel-is-being-ruined-by-influencers/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Rachel Johnson]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 12:19:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[My advice for Tucker Carlson]]></title>
-            <description><![CDATA[By Jacob Rees-Mogg]]></description>
-            <link>https://spectator.com/article/tucker-carlson-does-it-for-the-clicks/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/tucker-carlson-does-it-for-the-clicks/?edition=us</guid>
-            <dc:creator><![CDATA[Jacob Rees-Mogg]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 12:19:15 GMT</pubDate>
         </item>
     </channel>
 </rss>

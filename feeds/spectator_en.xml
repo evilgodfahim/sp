@@ -4,10 +4,34 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 15:34:04 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 22:54:59 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 15:34:04 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[What happened to the Caribbean?]]></title>
+            <description><![CDATA[By Geoff Hill]]></description>
+            <link>https://spectator.com/article/what-happened-to-the-caribbean/</link>
+            <guid isPermaLink="true">https://spectator.com/article/what-happened-to-the-caribbean/</guid>
+            <dc:creator><![CDATA[Geoff Hill]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Does climate change save more people than it kills?]]></title>
+            <description><![CDATA[By John O’Neill]]></description>
+            <link>https://spectator.com/article/does-climate-change-save-more-people-than-it-kills/</link>
+            <guid isPermaLink="true">https://spectator.com/article/does-climate-change-save-more-people-than-it-kills/</guid>
+            <dc:creator><![CDATA[John O’Neill]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The confected outrage against Mariella Frostrup]]></title>
+            <description><![CDATA[By Jawad Iqbal]]></description>
+            <link>https://spectator.com/article/the-confected-outrage-against-mariella-frostrup/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-confected-outrage-against-mariella-frostrup/</guid>
+            <dc:creator><![CDATA[Jawad Iqbal]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Now climate activists want to block new supermarkets]]></title>
             <description><![CDATA[By Sam Dumitriu]]></description>
@@ -4015,30 +4039,6 @@ https://www.]]></description>
             <link>https://spectator.com/article/the-grossness-of-russell-brand/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-grossness-of-russell-brand/</guid>
             <dc:creator><![CDATA[Max Jeffery]]></dc:creator>
-            <pubDate>Tue, 10 Nov 2026 08:59:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cambridge must hold its nerve over James Orr]]></title>
-            <description><![CDATA[By Elizabeth Spring]]></description>
-            <link>https://spectator.com/article/cambridge-must-hold-its-nerve-over-james-orr/</link>
-            <guid isPermaLink="true">https://spectator.com/article/cambridge-must-hold-its-nerve-over-james-orr/</guid>
-            <dc:creator><![CDATA[Elizabeth Spring]]></dc:creator>
-            <pubDate>Tue, 10 Nov 2026 08:59:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[‘Things were a bit limp’: BaMan, reviewed]]></title>
-            <description><![CDATA[Food]]></description>
-            <link>https://spectator.com/article/things-were-a-bit-limp-baman-reviewed/</link>
-            <guid isPermaLink="true">https://spectator.com/article/things-were-a-bit-limp-baman-reviewed/</guid>
-            <dc:creator><![CDATA[Angus Colwell]]></dc:creator>
-            <pubDate>Tue, 10 Nov 2026 08:59:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The new porn laws are bonkers]]></title>
-            <description><![CDATA[By Sean Thomas]]></description>
-            <link>https://spectator.com/article/the-new-porn-laws-are-bonkers/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-new-porn-laws-are-bonkers/</guid>
-            <dc:creator><![CDATA[Sean Thomas]]></dc:creator>
             <pubDate>Tue, 10 Nov 2026 08:59:29 GMT</pubDate>
         </item>
     </channel>

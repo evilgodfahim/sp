@@ -4,10 +4,98 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 08:30:56 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 06:55:58 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 03 Dec 2026 08:30:56 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Understand the Disney Adult]]></title>
+            <description><![CDATA[By Katherine Dee]]></description>
+            <link>https://spectator.com/article/understand-disney-adult-toys/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/understand-disney-adult-toys/?edition=us</guid>
+            <dc:creator><![CDATA[Katherine Dee]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The twilight of the boomers]]></title>
+            <description><![CDATA[By Julia Yost]]></description>
+            <link>https://spectator.com/article/twilight-boomers-julia-yost/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/twilight-boomers-julia-yost/?edition=us</guid>
+            <dc:creator><![CDATA[Julia Yost]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Homeschooling is no longer weird]]></title>
+            <description><![CDATA[American life]]></description>
+            <link>https://spectator.com/article/homeschooling-no-longer-weird/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/homeschooling-no-longer-weird/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Bill Kauffman]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Did you really think MAGA was dead?]]></title>
+            <description><![CDATA[Who says MAGA is dead?]]></description>
+            <link>https://spectator.com/article/really-think-maga-dead-post-midterms/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/really-think-maga-dead-post-midterms/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[My spooky nights in a 13th-century chateau]]></title>
+            <description><![CDATA[Still life]]></description>
+            <link>https://spectator.com/article/my-spooky-nights-in-a-13th-century-chateau/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/my-spooky-nights-in-a-13th-century-chateau/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Catriona Olding]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kim Jong-un has many reasons to be jolly]]></title>
+            <description><![CDATA[By Edward Howell]]></description>
+            <link>https://spectator.com/article/kim-jong-un-has-many-reasons-to-be-jolly/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/kim-jong-un-has-many-reasons-to-be-jolly/?edition=us</guid>
+            <dc:creator><![CDATA[Edward Howell]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Washington and Tehran both think time is on their side]]></title>
+            <description><![CDATA[By Charlie Gammell]]></description>
+            <link>https://spectator.com/article/washington-and-tehran-both-think-time-is-on-their-side/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/washington-and-tehran-both-think-time-is-on-their-side/?edition=us</guid>
+            <dc:creator><![CDATA[Charlie Gammell]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI could be about to break the internet]]></title>
+            <description><![CDATA[By John Armstrong]]></description>
+            <link>https://spectator.com/article/ai-could-be-about-to-break-the-internet/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/ai-could-be-about-to-break-the-internet/?edition=us</guid>
+            <dc:creator><![CDATA[John Armstrong]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The strange rebirth of Europe]]></title>
+            <description><![CDATA[By Douglas Murray]]></description>
+            <link>https://spectator.com/article/the-strange-rebirth-of-europe/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-strange-rebirth-of-europe/?edition=us</guid>
+            <dc:creator><![CDATA[Douglas Murray]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[At 75, I have become a Trotskyist again]]></title>
+            <description><![CDATA[By Peter Hitchens]]></description>
+            <link>https://spectator.com/article/at-75-i-have-become-a-trotskyist-again/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/at-75-i-have-become-a-trotskyist-again/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Peter Hitchens]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[America is turning its entrepreneurs into emperors]]></title>
+            <description><![CDATA[By Geoffrey Cain]]></description>
+            <link>https://spectator.com/article/america-turning-entrepreneurs-emperors-jensen-huang/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/america-turning-entrepreneurs-emperors-jensen-huang/?edition=us</guid>
+            <dc:creator><![CDATA[Geoffrey Cain]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The new Mad Men]]></title>
             <description><![CDATA[By Stephen Doig]]></description>
@@ -82,7 +170,11 @@
         </item>
         <item>
             <title><![CDATA[John Wayne lost the fight for the American mind long ago]]></title>
-            <description><![CDATA[By Neal Pollack]]></description>
+            <description><![CDATA[Woke 3 arrived with a rifle shot yesterday as the Orange County Board of Supervisors voted 3-2 to strip John Wayne’s name from its regional airport, restoring its original, boring name, Orange County Airport. They’d named the airport for Wayne, a longtime Orange County resident and the living avatar of Orange County Nixonian Republicanism, in 1979, shortly after his death. 
+
+
+
+Board chairman Doug Chaffee framed the decision as an exercise in regional branding, designed to promote Orange County as a business and tourism destination ahead of the 2028 Olympics, though I suspect your average Dutch sports tourist cares a lot more for John Wayne as an American symbol than he does for Orange County.]]></description>
             <link>https://spectator.com/article/john-wayne-airport-lost-fight-american-mind/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/john-wayne-airport-lost-fight-american-mind/?edition=us</guid>
             <dc:creator><![CDATA[Neal Pollack]]></dc:creator>
@@ -3931,94 +4023,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/kimberly-guilfoyle-and-the-maga-swamp/?edition=us</guid>
             <dc:creator><![CDATA[John Fund]]></dc:creator>
             <pubDate>Wed, 14 Oct 2026 14:12:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shane Gillis won’t silence me]]></title>
-            <description><![CDATA[By Bridget Phetasy]]></description>
-            <link>https://spectator.com/article/shane-gillis-wont-silence-me/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/shane-gillis-wont-silence-me/?edition=us</guid>
-            <dc:creator><![CDATA[Bridget Phetasy]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 14:12:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[We begged Hollywood for Sydney Sweeney]]></title>
-            <description><![CDATA[By Neal Pollack]]></description>
-            <link>https://spectator.com/article/we-begged-hollywood-for-sydney-sweeney/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/we-begged-hollywood-for-sydney-sweeney/?edition=us</guid>
-            <dc:creator><![CDATA[Neal Pollack]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 02:49:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[An open letter to Demi Lovato, whoever they is]]></title>
-            <description><![CDATA[By Jarvis Dupont]]></description>
-            <link>https://spectator.com/article/an-open-letter-to-demi-lovato-whoever-they-is/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/an-open-letter-to-demi-lovato-whoever-they-is/?edition=us</guid>
-            <dc:creator><![CDATA[Jarvis Dupont]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 23:32:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Tom Cruise’s Digger flopped at the box office]]></title>
-            <description><![CDATA[By Ross Clark]]></description>
-            <link>https://spectator.com/article/people-are-tiring-of-hollywoods-preaching-digger-tom-cruise/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/people-are-tiring-of-hollywoods-preaching-digger-tom-cruise/?edition=us</guid>
-            <dc:creator><![CDATA[Ross Clark]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 19:40:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Greta Thunberg is a protest addict]]></title>
-            <description><![CDATA[By Gareth Roberts]]></description>
-            <link>https://spectator.com/article/greta-thunberg-is-a-protest-addict/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/greta-thunberg-is-a-protest-addict/?edition=us</guid>
-            <dc:creator><![CDATA[Gareth Roberts]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 19:40:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The three levels of tailgaters]]></title>
-            <description><![CDATA[By Robert F. Moss]]></description>
-            <link>https://spectator.com/article/three-levels-tailgaters-college-football/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/three-levels-tailgaters-college-football/?edition=us</guid>
-            <dc:creator><![CDATA[Robert F. Moss]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:21:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[America must shore up its missile-building capabilities]]></title>
-            <description><![CDATA[By Geoffrey Cain]]></description>
-            <link>https://spectator.com/article/america-shore-missile-building-capabilities/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/america-shore-missile-building-capabilities/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
-            <dc:creator><![CDATA[Geoffrey Cain]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:21:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Trump’s second term self-destructed]]></title>
-            <description><![CDATA[10 years of Trump]]></description>
-            <link>https://spectator.com/article/trump-second-term-self-destructed/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/trump-second-term-self-destructed/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Christopher Caldwell]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:21:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[United by ambition: the ruthless rapacity of England’s two famous Cromwells]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/united-by-ambition-the-ruthless-rapacity-of-englands-two-famous-cromwells/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/united-by-ambition-the-ruthless-rapacity-of-englands-two-famous-cromwells/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Marcus Nevitt]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:21:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The bravery of Joshua Wong]]></title>
-            <description><![CDATA[By Benedict Rogers]]></description>
-            <link>https://spectator.com/article/the-bravery-of-joshua-wong/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-bravery-of-joshua-wong/?edition=us</guid>
-            <dc:creator><![CDATA[Benedict Rogers]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:21:49 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why does the internet hate the young man killed by a tiger?]]></title>
-            <description><![CDATA[By Bethel McGrew]]></description>
-            <link>https://spectator.com/article/is-a-tigers-life-more-valuable-than-a-humans/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/is-a-tigers-life-more-valuable-than-a-humans/?edition=us</guid>
-            <dc:creator><![CDATA[Bethel McGrew]]></dc:creator>
-            <pubDate>Tue, 13 Oct 2026 12:21:49 GMT</pubDate>
         </item>
     </channel>
 </rss>

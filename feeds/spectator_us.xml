@@ -4,10 +4,66 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 06:55:58 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 15:33:59 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 06:55:58 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Why Roman wine tastes better]]></title>
+            <description><![CDATA[By Roger Kimball]]></description>
+            <link>https://spectator.com/article/roman-wine-tastes-better/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/roman-wine-tastes-better/?edition=us</guid>
+            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Could Harry and Meghan move back to California?]]></title>
+            <description><![CDATA[By Alexander Larman]]></description>
+            <link>https://spectator.com/article/megxit-2-0-is-on-the-cards/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/megxit-2-0-is-on-the-cards/?edition=us</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[From Brussels with love: they’ve been expecting you, Mr. Burnham]]></title>
+            <description><![CDATA[By Tim Shipman]]></description>
+            <link>https://spectator.com/article/from-brussels-with-love-theyve-been-expecting-you-mr-burnham/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/from-brussels-with-love-theyve-been-expecting-you-mr-burnham/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Tim Shipman]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Roman wine tastes better]]></title>
+            <description><![CDATA[In vino veritas]]></description>
+            <link>https://spectator.com/article/roman-wine-tastes-better/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/roman-wine-tastes-better/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[At 75, I have become a Trotskyist again]]></title>
+            <description><![CDATA[Return of the revolutionary]]></description>
+            <link>https://spectator.com/article/at-75-i-have-become-a-trotskyist-again/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/at-75-i-have-become-a-trotskyist-again/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Peter Hitchens]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The strange rebirth of Europe]]></title>
+            <description><![CDATA[Spain]]></description>
+            <link>https://spectator.com/article/the-strange-rebirth-of-europe/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-strange-rebirth-of-europe/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Douglas Murray]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2026 was not the data center election]]></title>
+            <description><![CDATA[By James Johnson]]></description>
+            <link>https://spectator.com/article/2026-wasnt-data-center-election/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/2026-wasnt-data-center-election/?edition=us</guid>
+            <dc:creator><![CDATA[James Johnson]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 15:33:59 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Understand the Disney Adult]]></title>
             <description><![CDATA[By Katherine Dee]]></description>
@@ -3967,62 +4023,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/tucker-carlson-does-it-for-the-clicks/?edition=us</guid>
             <dc:creator><![CDATA[Jacob Rees-Mogg]]></dc:creator>
             <pubDate>Thu, 15 Oct 2026 12:19:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[There is no such thing as a clean execution]]></title>
-            <description><![CDATA[By Douglas Murray]]></description>
-            <link>https://spectator.com/article/there-is-no-such-thing-as-a-clean-execution/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/there-is-no-such-thing-as-a-clean-execution/?edition=us</guid>
-            <dc:creator><![CDATA[Douglas Murray]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 12:19:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Epstein files and the new Satanic Panic]]></title>
-            <description><![CDATA[By Bridget Phetasy]]></description>
-            <link>https://spectator.com/article/epstein-files-new-satanic-panic/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/epstein-files-new-satanic-panic/?edition=us</guid>
-            <dc:creator><![CDATA[Bridget Phetasy]]></dc:creator>
-            <pubDate>Thu, 15 Oct 2026 01:07:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Azerbaijan’s hijab ban has infuriated Turkey]]></title>
-            <description><![CDATA[By Daniel Thorpe]]></description>
-            <link>https://spectator.com/article/will-azerbaijans-hijab-ban-drive-a-permanent-wedge-with-turkey/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/will-azerbaijans-hijab-ban-drive-a-permanent-wedge-with-turkey/?edition=us</guid>
-            <dc:creator><![CDATA[Daniel Thorpe]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 19:05:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Social Reckoning is deeply boring]]></title>
-            <description><![CDATA[By Sam Kriss]]></description>
-            <link>https://spectator.com/article/the-social-reckoning-is-deeply-boring/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-social-reckoning-is-deeply-boring/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
-            <dc:creator><![CDATA[Sam Kriss]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 14:12:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can you get a real pumpkin spice latte in London?]]></title>
-            <description><![CDATA[Gourd intentions]]></description>
-            <link>https://spectator.com/article/real-pumpkin-spice-latte-london-psl/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/real-pumpkin-spice-latte-london-psl/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Jane Stannus]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 14:12:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What was the point of Trump’s diesel deal with Russia?]]></title>
-            <description><![CDATA[By Alexander Kolyandr]]></description>
-            <link>https://spectator.com/article/the-true-cost-of-trumps-diesel-deal-with-putin/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-true-cost-of-trumps-diesel-deal-with-putin/?edition=us</guid>
-            <dc:creator><![CDATA[Alexander Kolyandr]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 14:12:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kimberly Guilfoyle and the MAGA swamp]]></title>
-            <description><![CDATA[By John Fund]]></description>
-            <link>https://spectator.com/article/kimberly-guilfoyle-and-the-maga-swamp/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/kimberly-guilfoyle-and-the-maga-swamp/?edition=us</guid>
-            <dc:creator><![CDATA[John Fund]]></dc:creator>
-            <pubDate>Wed, 14 Oct 2026 14:12:57 GMT</pubDate>
         </item>
     </channel>
 </rss>

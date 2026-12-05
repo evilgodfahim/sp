@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 22:54:59 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 03:59:39 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 03:59:39 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[In defence of my father, Nicolas Sarkozy]]></title>
+            <description><![CDATA[By Louis Sarkozy]]></description>
+            <link>https://spectator.com/article/in-defence-of-my-father-nicolas-sarkozy/</link>
+            <guid isPermaLink="true">https://spectator.com/article/in-defence-of-my-father-nicolas-sarkozy/</guid>
+            <dc:creator><![CDATA[Louis Sarkozy]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 03:59:38 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[What happened to the Caribbean?]]></title>
             <description><![CDATA[By Geoff Hill]]></description>
@@ -4032,14 +4040,6 @@ https://www.]]></description>
             <guid isPermaLink="true">https://spectator.com/article/labour-suspends-david-walliams/</guid>
             <dc:creator><![CDATA[Steerpike]]></dc:creator>
             <pubDate>Tue, 10 Nov 2026 16:50:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[People loved Russell Brand because he was so vile]]></title>
-            <description><![CDATA[By Max Jeffery]]></description>
-            <link>https://spectator.com/article/the-grossness-of-russell-brand/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-grossness-of-russell-brand/</guid>
-            <dc:creator><![CDATA[Max Jeffery]]></dc:creator>
-            <pubDate>Tue, 10 Nov 2026 08:59:29 GMT</pubDate>
         </item>
     </channel>
 </rss>

@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 22:54:53 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 03:59:35 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 22:54:53 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 03:59:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Why the Houthis keep winning]]></title>
+            <description><![CDATA[By Paul Wood]]></description>
+            <link>https://spectator.com/article/houthis-keep-winning-saudi-arabia/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/houthis-keep-winning-saudi-arabia/?edition=us</guid>
+            <dc:creator><![CDATA[Paul Wood]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 03:59:34 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The right has a woman problem]]></title>
             <description><![CDATA[By Pedro L. Gonzalez]]></description>
@@ -4015,14 +4023,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/jack-smiths-plot-against-the-republic/?edition=us</guid>
             <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
             <pubDate>Fri, 16 Oct 2026 12:52:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Must Earl Spencer keep harking back to his address at Diana’s funeral?]]></title>
-            <description><![CDATA[By Ysenda Maxtone Graham]]></description>
-            <link>https://spectator.com/article/must-charles-spencer-keep-harking-back-to-his-address-at-dianas-funeral/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/must-charles-spencer-keep-harking-back-to-his-address-at-dianas-funeral/?edition=us</guid>
-            <dc:creator><![CDATA[Ysenda Maxtone Graham]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 07:42:37 GMT</pubDate>
         </item>
     </channel>
 </rss>

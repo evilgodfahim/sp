@@ -4,10 +4,26 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 11:12:25 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 19:42:07 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 06 Dec 2026 11:12:25 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 19:42:07 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Just bring back human beings]]></title>
+            <description><![CDATA[By Rory Sutherland]]></description>
+            <link>https://spectator.com/article/just-bring-back-human-beings/</link>
+            <guid isPermaLink="true">https://spectator.com/article/just-bring-back-human-beings/</guid>
+            <dc:creator><![CDATA[Rory Sutherland]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 19:42:07 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Jenrick distances Reform from Zia Yusuf's Meghan Markle tweet]]></title>
+            <description><![CDATA[By Joe Bedell-Brill]]></description>
+            <link>https://spectator.com/article/jenrick-distances-reform-from-zia-yusufs-meghan-markle-tweet/</link>
+            <guid isPermaLink="true">https://spectator.com/article/jenrick-distances-reform-from-zia-yusufs-meghan-markle-tweet/</guid>
+            <dc:creator><![CDATA[Joe Bedell-Brill]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 19:42:07 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The Stay-At-Home Dad]]></title>
             <description><![CDATA[‘We don’t do gender stereotypes,’ Tim smiles smugly, as he takes the baby off to change another nappy.  He is quite wrong, of course: he and Alice are as committed to one partner being the breadwinner (and the other the homemaker) as any Victorian patriarch. The only difference is the sexes; and that Tim didn’t say he was giving up work to look after the twins. He called it moving into ‘consultancy’.   
@@ -4019,22 +4035,6 @@ https://www.]]></description>
             <link>https://spectator.com/article/the-republicans-need-desantis-just-not-in-2028/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-republicans-need-desantis-just-not-in-2028/</guid>
             <dc:creator><![CDATA[Daniel McCarthy]]></dc:creator>
-            <pubDate>Wed, 11 Nov 2026 18:13:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Burnham should run a meat raffle, not a G7 economy]]></title>
-            <description><![CDATA[By Madeline Grant]]></description>
-            <link>https://spectator.com/article/burnham-should-run-a-meat-raffle-not-a-g7-economy/</link>
-            <guid isPermaLink="true">https://spectator.com/article/burnham-should-run-a-meat-raffle-not-a-g7-economy/</guid>
-            <dc:creator><![CDATA[Madeline Grant]]></dc:creator>
-            <pubDate>Wed, 11 Nov 2026 18:13:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The dangerous identity politics of Cambridge’s Simon Woolley]]></title>
-            <description><![CDATA[By Andrew Gilligan]]></description>
-            <link>https://spectator.com/article/the-dangerous-identity-politics-of-cambridges-simon-woolley/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-dangerous-identity-politics-of-cambridges-simon-woolley/</guid>
-            <dc:creator><![CDATA[Andrew Gilligan]]></dc:creator>
             <pubDate>Wed, 11 Nov 2026 18:13:45 GMT</pubDate>
         </item>
     </channel>

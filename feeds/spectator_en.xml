@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 21:39:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 02:53:35 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 21:39:07 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 02:53:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The joys of going to a gig alone]]></title>
+            <description><![CDATA[By Sarfraz Manzoor]]></description>
+            <link>https://spectator.com/article/the-joys-of-going-to-a-gig-alone/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-joys-of-going-to-a-gig-alone/</guid>
+            <dc:creator><![CDATA[Sarfraz Manzoor]]></dc:creator>
+            <pubDate>Sun, 06 Dec 2026 02:53:34 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Kemi has betrayed me]]></title>
             <description><![CDATA[By Jim Grenville]]></description>
@@ -4023,14 +4031,6 @@ https://www.]]></description>
             <link>https://spectator.com/article/why-i-changed-my-mind-about-marriage/</link>
             <guid isPermaLink="true">https://spectator.com/article/why-i-changed-my-mind-about-marriage/</guid>
             <dc:creator><![CDATA[Julie Bindel]]></dc:creator>
-            <pubDate>Wed, 11 Nov 2026 10:03:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Even Shakespeare was a slow starter]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/even-shakespeare-was-a-slow-starter/?homepage-tracking=high_density-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/even-shakespeare-was-a-slow-starter/?homepage-tracking=high_density-article-1</guid>
-            <dc:creator><![CDATA[Daniel Swift]]></dc:creator>
             <pubDate>Wed, 11 Nov 2026 10:03:21 GMT</pubDate>
         </item>
     </channel>

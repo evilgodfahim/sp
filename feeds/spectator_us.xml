@@ -4,10 +4,58 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 11:30:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 22:50:43 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 11:30:15 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Wanted: your best one-line restaurant review]]></title>
+            <description><![CDATA[By Jane Stannus]]></description>
+            <link>https://spectator.com/article/defense-one-line-restaurant-reviews/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/defense-one-line-restaurant-reviews/?edition=us</guid>
+            <dc:creator><![CDATA[Jane Stannus]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Germany’s AfD firewall is crumbling]]></title>
+            <description><![CDATA[By Lisa Haseldine]]></description>
+            <link>https://spectator.com/article/germanys-afd-firewall-is-crumbling/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/germanys-afd-firewall-is-crumbling/?edition=us</guid>
+            <dc:creator><![CDATA[Lisa Haseldine]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘They have no idea about anything and don’t care about anything’: Giuliano da Empoli on Silicon Valley’s techno-tyrants]]></title>
+            <description><![CDATA[‘Geniuses of self-limitation’]]></description>
+            <link>https://spectator.com/article/they-have-no-idea-about-anything-and-dont-care-about-anything-giuliano-da-empoli-on-silicon-valleys-techno-tyrants/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/they-have-no-idea-about-anything-and-dont-care-about-anything-giuliano-da-empoli-on-silicon-valleys-techno-tyrants/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Louis Sarkozy]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why the Houthis keep winning]]></title>
+            <description><![CDATA[Riyalpolitik]]></description>
+            <link>https://spectator.com/article/houthis-keep-winning-saudi-arabia/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/houthis-keep-winning-saudi-arabia/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Paul Wood]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wanted: your best one-line restaurant review]]></title>
+            <description><![CDATA[By Jane Stannus]]></description>
+            <link>https://spectator.com/article/defense-one-line-restaurant-reviews/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/defense-one-line-restaurant-reviews/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Jane Stannus]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Who’s happiest about AOC’s Senate run?]]></title>
+            <description><![CDATA[By Cockburn]]></description>
+            <link>https://spectator.com/article/happiest-about-aoc-senate-run/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/happiest-about-aoc-senate-run/?edition=us</guid>
+            <dc:creator><![CDATA[Cockburn]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:50:43 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[I spent 25 years fighting neocons. Then Trump became one]]></title>
             <description><![CDATA[By Scott McConnell]]></description>
@@ -498,7 +546,15 @@
         </item>
         <item>
             <title><![CDATA[Au revoir to French]]></title>
-            <description><![CDATA[By Sean Thomas]]></description>
+            <description><![CDATA[A couple of weeks ago, in the autumn sun of the High Atlas, I trekked from the Kasbah du Toubkal down into Morocco’s Azzaden Valley. It is an exhilarating landscape – smoky old villages and green walnut orchards, surrounded by snow-dusted peaks. Arguably, it is best appreciated on a roof terrace with a steaming pot of tagine, so that’s where I put myself.
+
+
+
+Between spicy mouthfuls, I asked my young Amazigh (Berber) mountain guide whether he spoke much French to his clients. He looked at me as though I had asked whether he traveled to Marrakech by penny farthing. “No one learns French any more,” he spat, in triumphant, self-taught English.
+
+
+
+The venom in his voice startled me, though it shouldn’t have.]]></description>
             <link>https://spectator.com/article/au-revoir-to-french/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/au-revoir-to-french/?edition=us</guid>
             <dc:creator><![CDATA[Sean Thomas]]></dc:creator>
@@ -914,15 +970,7 @@
         </item>
         <item>
             <title><![CDATA[Danny Tommo and the truth about two-tier policing]]></title>
-            <description><![CDATA[I know we are not meant to use the term “two-tier policing” in the UK because it upsets Labour politicians – and that is the last thing any of us would want to do. But it isn’t just two-tier policing that is a problem. It is also two-tier justice and two-tier sentencing.
-
-
-
-Take the case of Danny Tommo, which I have written about before. Last week the 37-year-old was sentenced to 15 months in prison after pleading guilty to criminal damage. In September he was filmed in the English Channel slashing a dinghy belonging to one of the people-smuggling gangs bringing – with the help of the British and French authorities – illegal migrants into the UK.
-
-
-
-Why should a sexual assailant be regarded as fine to be out on the streets and Danny Tommo not?]]></description>
+            <description><![CDATA[By Douglas Murray]]></description>
             <link>https://spectator.com/article/danny-tommo-and-the-truth-about-two-tier-policing/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/danny-tommo-and-the-truth-about-two-tier-policing/?edition=us</guid>
             <dc:creator><![CDATA[Douglas Murray]]></dc:creator>
@@ -3971,54 +4019,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/love-is-complicated-as-is-the-history-of-its-most-iconic-and-influential-deity/?edition=us</guid>
             <dc:creator><![CDATA[Lucinda Bredin]]></dc:creator>
             <pubDate>Sun, 18 Oct 2026 12:18:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The three levels of tailgaters]]></title>
-            <description><![CDATA[By Robert F. Moss]]></description>
-            <link>https://spectator.com/article/three-levels-tailgaters-college-football/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/three-levels-tailgaters-college-football/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
-            <dc:creator><![CDATA[Robert F. Moss]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:18:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fentanyl, coming soon to a park near you]]></title>
-            <description><![CDATA[Drugs]]></description>
-            <link>https://spectator.com/article/fentanyl-coming-soon-to-a-park-near-you/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/fentanyl-coming-soon-to-a-park-near-you/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Mary Wakefield]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:18:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rifts and reconciliations: Adam and Eve, by Jeffrey Archer, reviewed]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/rifts-and-reconciliations-adam-and-eve-by-jeffrey-archer-reviewed/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/rifts-and-reconciliations-adam-and-eve-by-jeffrey-archer-reviewed/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Brian Martin]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:18:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The truth about the anarchy in France]]></title>
-            <description><![CDATA[By Gavin Mortimer]]></description>
-            <link>https://spectator.com/article/the-truth-about-the-anarchy-in-france/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-truth-about-the-anarchy-in-france/?edition=us</guid>
-            <dc:creator><![CDATA[Gavin Mortimer]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:18:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[France is paying for its indulgence of the young]]></title>
-            <description><![CDATA[By Louis Sarkozy]]></description>
-            <link>https://spectator.com/article/france-is-paying-for-its-indulgence-of-the-young/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/france-is-paying-for-its-indulgence-of-the-young/?edition=us</guid>
-            <dc:creator><![CDATA[Louis Sarkozy]]></dc:creator>
-            <pubDate>Sun, 18 Oct 2026 12:18:19 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rifts and reconciliations: Adam and Eve, by Jeffrey Archer, reviewed]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/rifts-and-reconciliations-adam-and-eve-by-jeffrey-archer-reviewed/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/rifts-and-reconciliations-adam-and-eve-by-jeffrey-archer-reviewed/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Brian Martin]]></dc:creator>
-            <pubDate>Sat, 17 Oct 2026 11:52:21 GMT</pubDate>
         </item>
     </channel>
 </rss>

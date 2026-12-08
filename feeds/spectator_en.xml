@@ -4,13 +4,53 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 10:46:52 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:12:22 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 07 Dec 2026 10:46:52 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 00:12:22 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Sex education is turning our kids into prudes]]></title>
+            <description><![CDATA[By Joanna Williams]]></description>
+            <link>https://spectator.com/article/sex-education-is-turning-our-kids-into-prudes/</link>
+            <guid isPermaLink="true">https://spectator.com/article/sex-education-is-turning-our-kids-into-prudes/</guid>
+            <dc:creator><![CDATA[Joanna Williams]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The difficulty with stopping ‘corridor care’]]></title>
+            <description><![CDATA[By Isabel Hardman]]></description>
+            <link>https://spectator.com/article/the-difficulty-with-stopping-corridor-care/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-difficulty-with-stopping-corridor-care/</guid>
+            <dc:creator><![CDATA[Isabel Hardman]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Exclusive: Ten crazy policies the Greens want to bring to Britain]]></title>
+            <description><![CDATA[By Noa Hoffman]]></description>
+            <link>https://spectator.com/article/exclusive-ten-crazy-policies-the-greens-want-to-bring-to-britain/</link>
+            <guid isPermaLink="true">https://spectator.com/article/exclusive-ten-crazy-policies-the-greens-want-to-bring-to-britain/</guid>
+            <dc:creator><![CDATA[Noa Hoffman]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is Britain still a safe space for Christians?]]></title>
+            <description><![CDATA[By Lois McLatchie Miller]]></description>
+            <link>https://spectator.com/article/is-britain-still-a-safe-space-for-christians/</link>
+            <guid isPermaLink="true">https://spectator.com/article/is-britain-still-a-safe-space-for-christians/</guid>
+            <dc:creator><![CDATA[Lois McLatchie Miller]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The problem with MI6’s public appearances]]></title>
+            <description><![CDATA[By Ameer Kotecha]]></description>
+            <link>https://spectator.com/article/the-problem-with-mi6s-public-appearances/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-problem-with-mi6s-public-appearances/</guid>
+            <dc:creator><![CDATA[Ameer Kotecha]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:22 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[What’s the point of Zia Yusuf?]]></title>
-            <description><![CDATA[By Sam Leith]]></description>
+            <description><![CDATA[Reform]]></description>
             <link>https://spectator.com/article/whats-the-point-of-zia-yusuf/</link>
             <guid isPermaLink="true">https://spectator.com/article/whats-the-point-of-zia-yusuf/</guid>
             <dc:creator><![CDATA[Sam Leith]]></dc:creator>
@@ -90,7 +130,7 @@
         </item>
         <item>
             <title><![CDATA[Has Meloni finally learned to love Le Pen?]]></title>
-            <description><![CDATA[By Gavin Mortimer]]></description>
+            <description><![CDATA[Rivals]]></description>
             <link>https://spectator.com/article/has-meloni-finally-learned-to-love-le-pen/</link>
             <guid isPermaLink="true">https://spectator.com/article/has-meloni-finally-learned-to-love-le-pen/</guid>
             <dc:creator><![CDATA[Gavin Mortimer]]></dc:creator>
@@ -98,7 +138,7 @@
         </item>
         <item>
             <title><![CDATA[How to wreck Parliament]]></title>
-            <description><![CDATA[By Jesse Norman]]></description>
+            <description><![CDATA[Politics]]></description>
             <link>https://spectator.com/article/how-to-wreck-parliament/</link>
             <guid isPermaLink="true">https://spectator.com/article/how-to-wreck-parliament/</guid>
             <dc:creator><![CDATA[Jesse Norman]]></dc:creator>
@@ -138,7 +178,7 @@
         </item>
         <item>
             <title><![CDATA[The problem with Burnham’s rape myths crackdown]]></title>
-            <description><![CDATA[Pursuit of justice]]></description>
+            <description><![CDATA[By Andrew Tettenborn]]></description>
             <link>https://spectator.com/article/the-problem-with-burnhams-rape-myths-crackdown/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-problem-with-burnhams-rape-myths-crackdown/</guid>
             <dc:creator><![CDATA[Andrew Tettenborn]]></dc:creator>
@@ -146,7 +186,7 @@
         </item>
         <item>
             <title><![CDATA[Economics is not ‘too male’ or ‘too white’]]></title>
-            <description><![CDATA[‘Dismal science’]]></description>
+            <description><![CDATA[By Mani Basharzad]]></description>
             <link>https://spectator.com/article/economics-is-not-too-male-or-too-white/</link>
             <guid isPermaLink="true">https://spectator.com/article/economics-is-not-too-male-or-too-white/</guid>
             <dc:creator><![CDATA[Mani Basharzad]]></dc:creator>
@@ -186,7 +226,7 @@
         </item>
         <item>
             <title><![CDATA[How Stroud found itself on the asylum seeker frontline]]></title>
-            <description><![CDATA[Refugees welcome?]]></description>
+            <description><![CDATA[By David Shipley]]></description>
             <link>https://spectator.com/article/how-stroud-found-itself-on-the-asylum-seeker-frontline/</link>
             <guid isPermaLink="true">https://spectator.com/article/how-stroud-found-itself-on-the-asylum-seeker-frontline/</guid>
             <dc:creator><![CDATA[David Shipley]]></dc:creator>
@@ -3991,46 +4031,6 @@ https://www.]]></description>
             <link>https://spectator.com/article/this-is-what-opera-should-be-like/</link>
             <guid isPermaLink="true">https://spectator.com/article/this-is-what-opera-should-be-like/</guid>
             <dc:creator><![CDATA[Richard Bratby]]></dc:creator>
-            <pubDate>Thu, 12 Nov 2026 01:11:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Sins of the mother: The Hill, by Harriet Clark, reviewed]]></title>
-            <description><![CDATA[By Susie Mesure]]></description>
-            <link>https://spectator.com/article/sins-of-the-mother-the-hill-by-harriet-clark-reviewed/</link>
-            <guid isPermaLink="true">https://spectator.com/article/sins-of-the-mother-the-hill-by-harriet-clark-reviewed/</guid>
-            <dc:creator><![CDATA[Susie Mesure]]></dc:creator>
-            <pubDate>Thu, 12 Nov 2026 01:11:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ghost stories by candlelight with M.R. James]]></title>
-            <description><![CDATA[By Melanie McDonagh]]></description>
-            <link>https://spectator.com/article/ghost-stories-by-candlelight-with-m-r-james/</link>
-            <guid isPermaLink="true">https://spectator.com/article/ghost-stories-by-candlelight-with-m-r-james/</guid>
-            <dc:creator><![CDATA[Melanie McDonagh]]></dc:creator>
-            <pubDate>Thu, 12 Nov 2026 01:11:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A photographic movement with soul, poetry and style]]></title>
-            <description><![CDATA[By Hermione Eyre]]></description>
-            <link>https://spectator.com/article/a-photographic-movement-with-soul-poetry-and-style/</link>
-            <guid isPermaLink="true">https://spectator.com/article/a-photographic-movement-with-soul-poetry-and-style/</guid>
-            <dc:creator><![CDATA[Hermione Eyre]]></dc:creator>
-            <pubDate>Thu, 12 Nov 2026 01:11:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The polyamorous side to pineapples]]></title>
-            <description><![CDATA[By Olivia Potts]]></description>
-            <link>https://spectator.com/article/the-polyamorous-side-to-pineapples/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-polyamorous-side-to-pineapples/</guid>
-            <dc:creator><![CDATA[Olivia Potts]]></dc:creator>
-            <pubDate>Thu, 12 Nov 2026 01:11:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Braving the Garrick club with the biggest racing fan I know]]></title>
-            <description><![CDATA[By Charlie Brooks]]></description>
-            <link>https://spectator.com/article/braving-the-garrick-club-with-the-biggest-racing-fan-i-know/</link>
-            <guid isPermaLink="true">https://spectator.com/article/braving-the-garrick-club-with-the-biggest-racing-fan-i-know/</guid>
-            <dc:creator><![CDATA[Charlie Brooks]]></dc:creator>
             <pubDate>Thu, 12 Nov 2026 01:11:32 GMT</pubDate>
         </item>
     </channel>

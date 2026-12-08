@@ -4,10 +4,74 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 10:46:48 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 00:12:16 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 07 Dec 2026 10:46:48 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Angel Studios is bringing God back to the cinema]]></title>
+            <description><![CDATA[Winging it]]></description>
+            <link>https://spectator.com/article/angel-studios-bringing-god-back-cinema/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/angel-studios-bringing-god-back-cinema/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How badly is Germany’s car industry stalling?]]></title>
+            <description><![CDATA[By Constantin Eckner]]></description>
+            <link>https://spectator.com/article/how-badly-is-germanys-car-industry-stalling/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-badly-is-germanys-car-industry-stalling/?edition=us</guid>
+            <dc:creator><![CDATA[Constantin Eckner]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is Bangkok the world’s most civilized city?]]></title>
+            <description><![CDATA[By William Atkinson]]></description>
+            <link>https://spectator.com/article/is-bangkok-the-worlds-most-civilised-city/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/is-bangkok-the-worlds-most-civilised-city/?edition=us</guid>
+            <dc:creator><![CDATA[William Atkinson]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[‘They have no idea about anything and don’t care about anything’: Giuliano da Empoli on Silicon Valley’s techno-tyrants]]></title>
+            <description><![CDATA[By Louis Sarkozy]]></description>
+            <link>https://spectator.com/article/they-have-no-idea-about-anything-and-dont-care-about-anything-giuliano-da-empoli-on-silicon-valleys-techno-tyrants/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/they-have-no-idea-about-anything-and-dont-care-about-anything-giuliano-da-empoli-on-silicon-valleys-techno-tyrants/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Louis Sarkozy]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[No, Pangram isn’t racist]]></title>
+            <description><![CDATA[Write lies]]></description>
+            <link>https://spectator.com/article/pangram-racist-ai-authors/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/pangram-racist-ai-authors/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Max Horder]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Understand the Disney Adult]]></title>
+            <description><![CDATA[Toy story]]></description>
+            <link>https://spectator.com/article/understand-disney-adult-toys/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/understand-disney-adult-toys/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Katherine Dee]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Golden Globes have descended into madness]]></title>
+            <description><![CDATA[By Alexander Larman]]></description>
+            <link>https://spectator.com/article/the-golden-globes-have-descended-into-madness/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-golden-globes-have-descended-into-madness/?edition=us</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Has Meloni finally learned to love Le Pen?]]></title>
+            <description><![CDATA[By Gavin Mortimer]]></description>
+            <link>https://spectator.com/article/has-meloni-finally-learned-to-love-le-pen/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/has-meloni-finally-learned-to-love-le-pen/?edition=us</guid>
+            <dc:creator><![CDATA[Gavin Mortimer]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:12:16 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[As long as it’s black (and white)]]></title>
             <description><![CDATA[By Robert Ryan]]></description>
@@ -354,11 +418,7 @@
         </item>
         <item>
             <title><![CDATA[John Wayne lost the fight for the American mind long ago]]></title>
-            <description><![CDATA[Woke 3 arrived with a rifle shot yesterday as the Orange County Board of Supervisors voted 3-2 to strip John Wayne’s name from its regional airport, restoring its original, boring name, Orange County Airport. They’d named the airport for Wayne, a longtime Orange County resident and the living avatar of Orange County Nixonian Republicanism, in 1979, shortly after his death. 
-
-
-
-Board chairman Doug Chaffee framed the decision as an exercise in regional branding, designed to promote Orange County as a business and tourism destination ahead of the 2028 Olympics, though I suspect your average Dutch sports tourist cares a lot more for John Wayne as an American symbol than he does for Orange County.]]></description>
+            <description><![CDATA[By Neal Pollack]]></description>
             <link>https://spectator.com/article/john-wayne-airport-lost-fight-american-mind/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/john-wayne-airport-lost-fight-american-mind/?edition=us</guid>
             <dc:creator><![CDATA[Neal Pollack]]></dc:creator>
@@ -3959,70 +4019,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/silicon-valley-runs-on-hype/?edition=us</guid>
             <dc:creator><![CDATA[Geoffrey Cain]]></dc:creator>
             <pubDate>Sat, 17 Oct 2026 11:52:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fentanyl, coming soon to a park near you]]></title>
-            <description><![CDATA[By Mary Wakefield]]></description>
-            <link>https://spectator.com/article/fentanyl-coming-soon-to-a-park-near-you/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/fentanyl-coming-soon-to-a-park-near-you/?edition=us</guid>
-            <dc:creator><![CDATA[Mary Wakefield]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 17:05:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why are people surprised when animals defend themselves?]]></title>
-            <description><![CDATA[By William Atkinson]]></description>
-            <link>https://spectator.com/article/why-are-people-surprised-when-animals-defend-themselves/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-are-people-surprised-when-animals-defend-themselves/?edition=us</guid>
-            <dc:creator><![CDATA[William Atkinson]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 17:05:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[After years of socialism, is Spain about to turn to the far-right?]]></title>
-            <description><![CDATA[By Graham Keeley]]></description>
-            <link>https://spectator.com/article/after-years-of-socialism-is-spain-about-to-turn-to-the-far-right/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/after-years-of-socialism-is-spain-about-to-turn-to-the-far-right/?edition=us</guid>
-            <dc:creator><![CDATA[Graham Keeley]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 17:05:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rifts and reconciliations: Adam and Eve, by Jeffrey Archer, reviewed]]></title>
-            <description><![CDATA[By Brian Martin]]></description>
-            <link>https://spectator.com/article/rifts-and-reconciliations-adam-and-eve-by-jeffrey-archer-reviewed/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/rifts-and-reconciliations-adam-and-eve-by-jeffrey-archer-reviewed/?edition=us</guid>
-            <dc:creator><![CDATA[Brian Martin]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 17:05:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The winter of Trumpian discontent]]></title>
-            <description><![CDATA[By Freddy Gray]]></description>
-            <link>https://spectator.com/article/the-winter-of-trumpian-discontent/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-winter-of-trumpian-discontent/?edition=us</guid>
-            <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 17:05:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Katie Zacharia, attorney at law?]]></title>
-            <description><![CDATA[By Cockburn]]></description>
-            <link>https://spectator.com/article/katie-zacharia-attorney-at-law/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/katie-zacharia-attorney-at-law/?edition=us</guid>
-            <dc:creator><![CDATA[Cockburn]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 17:05:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why did my mother go mad?]]></title>
-            <description><![CDATA[By Nicholas Farrell]]></description>
-            <link>https://spectator.com/article/why-did-my-mother-go-mad/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-did-my-mother-go-mad/?edition=us</guid>
-            <dc:creator><![CDATA[Nicholas Farrell]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:52:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The world’s greatest hotel has blocked the invasion of influencers]]></title>
-            <description><![CDATA[By Rachel Johnson]]></description>
-            <link>https://spectator.com/article/the-worlds-greatest-hotel-is-being-ruined-by-influencers/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-worlds-greatest-hotel-is-being-ruined-by-influencers/?edition=us</guid>
-            <dc:creator><![CDATA[Rachel Johnson]]></dc:creator>
-            <pubDate>Fri, 16 Oct 2026 12:52:45 GMT</pubDate>
         </item>
     </channel>
 </rss>

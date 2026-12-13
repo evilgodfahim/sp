@@ -4,10 +4,42 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 11:38:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 03:35:55 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 12 Dec 2026 11:38:27 GMT</pubDate>
+        <pubDate>Sun, 13 Dec 2026 03:35:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The rise of the nympho nepo daughters]]></title>
+            <description><![CDATA[By Julie Burchill]]></description>
+            <link>https://spectator.com/article/the-rise-of-the-nympho-nepo-daughters/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-rise-of-the-nympho-nepo-daughters/</guid>
+            <dc:creator><![CDATA[Julie Burchill]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 03:35:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[NHS staff are getting away with snooping on your health records]]></title>
+            <description><![CDATA[By Henry Lloyd]]></description>
+            <link>https://spectator.com/article/nhs-staff-are-getting-away-with-snooping-on-your-health-records/</link>
+            <guid isPermaLink="true">https://spectator.com/article/nhs-staff-are-getting-away-with-snooping-on-your-health-records/</guid>
+            <dc:creator><![CDATA[Henry Lloyd]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 03:35:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to catch a spy]]></title>
+            <description><![CDATA[By Boris Volodarsky]]></description>
+            <link>https://spectator.com/article/how-to-catch-a-spy/</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-to-catch-a-spy/</guid>
+            <dc:creator><![CDATA[Boris Volodarsky]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 03:35:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Joshua vs Fury: a snoozefest]]></title>
+            <description><![CDATA[By Mike Jakeman]]></description>
+            <link>https://spectator.com/article/joshua-vs-fury-a-snoozefest/</link>
+            <guid isPermaLink="true">https://spectator.com/article/joshua-vs-fury-a-snoozefest/</guid>
+            <dc:creator><![CDATA[Mike Jakeman]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 03:35:55 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[My whirlwind week as White House Press Secretary]]></title>
             <description><![CDATA[By Katie Zacharia]]></description>
@@ -4018,38 +4050,6 @@ https://www.]]></description>
             <guid isPermaLink="true">https://spectator.com/article/britain-is-living-through-a-protein-epidemic/</guid>
             <dc:creator><![CDATA[Ivo Delingpole]]></dc:creator>
             <pubDate>Wed, 18 Nov 2026 12:39:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Labour is running out of time to prepare Britain for war]]></title>
-            <description><![CDATA[By Eliot Wilson]]></description>
-            <link>https://spectator.com/article/labour-is-running-out-of-time-to-prepare-britain-for-war/</link>
-            <guid isPermaLink="true">https://spectator.com/article/labour-is-running-out-of-time-to-prepare-britain-for-war/</guid>
-            <dc:creator><![CDATA[Eliot Wilson]]></dc:creator>
-            <pubDate>Tue, 17 Nov 2026 22:05:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[TG Jones can finally be put out of its misery]]></title>
-            <description><![CDATA[By Matthew Lynn]]></description>
-            <link>https://spectator.com/article/tg-jones-can-finally-be-put-out-of-its-misery/</link>
-            <guid isPermaLink="true">https://spectator.com/article/tg-jones-can-finally-be-put-out-of-its-misery/</guid>
-            <dc:creator><![CDATA[Matthew Lynn]]></dc:creator>
-            <pubDate>Tue, 17 Nov 2026 22:05:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is music going to be replaced by AI slop?]]></title>
-            <description><![CDATA[By John Power]]></description>
-            <link>https://spectator.com/article/is-music-going-to-be-replaced-by-ai-slop/</link>
-            <guid isPermaLink="true">https://spectator.com/article/is-music-going-to-be-replaced-by-ai-slop/</guid>
-            <dc:creator><![CDATA[John Power]]></dc:creator>
-            <pubDate>Tue, 17 Nov 2026 22:05:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The great paradox of Western civilisation]]></title>
-            <description><![CDATA[By Eliezer Zobin]]></description>
-            <link>https://spectator.com/article/the-great-paradox-of-western-civilisation/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-great-paradox-of-western-civilisation/</guid>
-            <dc:creator><![CDATA[Eliezer Zobin]]></dc:creator>
-            <pubDate>Tue, 17 Nov 2026 22:05:28 GMT</pubDate>
         </item>
     </channel>
 </rss>

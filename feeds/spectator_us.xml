@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 18:41:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 08:24:33 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 13 Dec 2026 18:41:03 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 08:24:33 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Flight 93 heroes deserve the Presidential Medal of Freedom]]></title>
+            <description><![CDATA[By Joseph D'Hippolito]]></description>
+            <link>https://spectator.com/article/flight-93-heroes-deserve-the-presidential-medal-of-freedom/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/flight-93-heroes-deserve-the-presidential-medal-of-freedom/?edition=us</guid>
+            <dc:creator><![CDATA[Joseph D'Hippolito]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 08:24:32 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[How we fell for The Devils]]></title>
             <description><![CDATA[By Alexander Larman]]></description>
@@ -4014,14 +4022,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/exploring-the-forgotten-towns-of-green-bay/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/exploring-the-forgotten-towns-of-green-bay/?edition=us</guid>
             <dc:creator><![CDATA[Jennifer Billock]]></dc:creator>
-            <pubDate>Thu, 22 Oct 2026 23:55:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Homesick for Tennessee: The Newer World, by Sebastian Barry, reviewed]]></title>
-            <description><![CDATA[By Susie Mesure]]></description>
-            <link>https://spectator.com/article/homesick-for-tennessee-the-newer-world-by-sebastian-barry-reviewed/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/homesick-for-tennessee-the-newer-world-by-sebastian-barry-reviewed/?edition=us</guid>
-            <dc:creator><![CDATA[Susie Mesure]]></dc:creator>
             <pubDate>Thu, 22 Oct 2026 23:55:14 GMT</pubDate>
         </item>
     </channel>

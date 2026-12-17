@@ -4,13 +4,77 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 01:59:31 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 08:09:20 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 01:59:31 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[I found out I was nominated for the Booker, dropped my sandwich and stepped in it]]></title>
+            <description><![CDATA[Novelist’s Notebook]]></description>
+            <link>https://spectator.com/article/i-found-out-i-was-nominated-for-the-booker-dropped-my-sandwich-and-stepped-in-it/?homepage-tracking=high_density-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/i-found-out-i-was-nominated-for-the-booker-dropped-my-sandwich-and-stepped-in-it/?homepage-tracking=high_density-article-2</guid>
+            <dc:creator><![CDATA[M. John Harrison]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[At 14, I asked Agatha Christie for an interview. To my amazement, she said yes]]></title>
+            <description><![CDATA[Murder, she wrote]]></description>
+            <link>https://spectator.com/article/at-14-i-asked-agatha-christie-for-an-interview-to-my-amazement-she-said-yes/?homepage-tracking=high_density-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/at-14-i-asked-agatha-christie-for-an-interview-to-my-amazement-she-said-yes/?homepage-tracking=high_density-article-3</guid>
+            <dc:creator><![CDATA[David Llewelyn]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[My day with Clavicular at Art Basel]]></title>
+            <description><![CDATA[Maxxed out]]></description>
+            <link>https://spectator.com/article/day-clavicular-art-basel/</link>
+            <guid isPermaLink="true">https://spectator.com/article/day-clavicular-art-basel/</guid>
+            <dc:creator><![CDATA[Rob Henderson]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Westminster needs more political advisers]]></title>
+            <description><![CDATA[By Matt Pound]]></description>
+            <link>https://spectator.com/article/westminster-needs-more-political-advisers/</link>
+            <guid isPermaLink="true">https://spectator.com/article/westminster-needs-more-political-advisers/</guid>
+            <dc:creator><![CDATA[Matt Pound]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Andy Burnham is the new Keir Starmer]]></title>
+            <description><![CDATA[By Tom Slater]]></description>
+            <link>https://spectator.com/article/andy-burnham-is-the-new-keir-starmer/</link>
+            <guid isPermaLink="true">https://spectator.com/article/andy-burnham-is-the-new-keir-starmer/</guid>
+            <dc:creator><![CDATA[Tom Slater]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Line of Duty stopped reflecting modern Britain years ago]]></title>
+            <description><![CDATA[Law and order]]></description>
+            <link>https://spectator.com/article/line-of-duty-stopped-reflecting-modern-britain-years-ago/</link>
+            <guid isPermaLink="true">https://spectator.com/article/line-of-duty-stopped-reflecting-modern-britain-years-ago/</guid>
+            <dc:creator><![CDATA[Stephen Daisley]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[I found out I was nominated for the Booker, dropped my sandwich and stepped in it]]></title>
+            <description><![CDATA[Novelist’s Notebook]]></description>
+            <link>https://spectator.com/article/i-found-out-i-was-nominated-for-the-booker-dropped-my-sandwich-and-stepped-in-it/</link>
+            <guid isPermaLink="true">https://spectator.com/article/i-found-out-i-was-nominated-for-the-booker-dropped-my-sandwich-and-stepped-in-it/</guid>
+            <dc:creator><![CDATA[M. John Harrison]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[At 14, I asked Agatha Christie for an interview. To my amazement, she said yes]]></title>
+            <description><![CDATA[Murder, she wrote]]></description>
+            <link>https://spectator.com/article/at-14-i-asked-agatha-christie-for-an-interview-to-my-amazement-she-said-yes/</link>
+            <guid isPermaLink="true">https://spectator.com/article/at-14-i-asked-agatha-christie-for-an-interview-to-my-amazement-she-said-yes/</guid>
+            <dc:creator><![CDATA[David Llewelyn]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[We are not ready for war with Russia]]></title>
-            <description><![CDATA[By Simon Diggins]]></description>
+            <description><![CDATA[Defence]]></description>
             <link>https://spectator.com/article/we-are-not-ready-for-war-with-russia/</link>
             <guid isPermaLink="true">https://spectator.com/article/we-are-not-ready-for-war-with-russia/</guid>
             <dc:creator><![CDATA[Simon Diggins]]></dc:creator>
@@ -18,7 +82,7 @@
         </item>
         <item>
             <title><![CDATA[Dune: Part Three is breathtakingly visionary entertainment]]></title>
-            <description><![CDATA[Denis Villeneuve’s Dune sequel, the third and (supposedly) last in his trilogy, comes with one advantage and one disadvantage when it hits cinemas this Christmas. It has attracted acres of free publicity due to the announcement that Robert Pattinson, who features as the shape-shifting, eyebrowless assassin Scytale in this picture, will be playing James Bond for Villeneuve: cue dozens of thinkpieces (of which this review will not be one) about what can be gleaned about Pattinson and Villeneuve’s approach for their 007 film. But it is opening against the Avengers: Doomsday picture, which is almost certain to take the box-office crown, so hysterical was the hype engendered by the Marvel machine.]]></description>
+            <description><![CDATA[Cinema]]></description>
             <link>https://spectator.com/article/dune-part-three-breathtakingly-visionary-entertainment/</link>
             <guid isPermaLink="true">https://spectator.com/article/dune-part-three-breathtakingly-visionary-entertainment/</guid>
             <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
@@ -82,7 +146,7 @@
         </item>
         <item>
             <title><![CDATA[Grace Campbell is living proof that nepo babies aren’t what they were]]></title>
-            <description><![CDATA[JK Rowling]]></description>
+            <description><![CDATA[By Brendan O’Neill]]></description>
             <link>https://spectator.com/article/grace-campbell-is-living-proof-that-nepo-babies-arent-what-they-were/</link>
             <guid isPermaLink="true">https://spectator.com/article/grace-campbell-is-living-proof-that-nepo-babies-arent-what-they-were/</guid>
             <dc:creator><![CDATA[Brendan O’Neill]]></dc:creator>
@@ -90,7 +154,7 @@
         </item>
         <item>
             <title><![CDATA[Is this the end of Britain’s most crotchety pub rule?]]></title>
-            <description><![CDATA[Samuel Smith's]]></description>
+            <description><![CDATA[By John Sturgis]]></description>
             <link>https://spectator.com/article/is-this-the-end-of-britains-most-crotchety-pub-rule/</link>
             <guid isPermaLink="true">https://spectator.com/article/is-this-the-end-of-britains-most-crotchety-pub-rule/</guid>
             <dc:creator><![CDATA[John Sturgis]]></dc:creator>
@@ -122,7 +186,7 @@
         </item>
         <item>
             <title><![CDATA[Nannies should know their place]]></title>
-            <description><![CDATA[Mind your manners]]></description>
+            <description><![CDATA[By Eilidh Hargreaves]]></description>
             <link>https://spectator.com/article/nannies-should-know-their-place/</link>
             <guid isPermaLink="true">https://spectator.com/article/nannies-should-know-their-place/</guid>
             <dc:creator><![CDATA[Eilidh Hargreaves]]></dc:creator>
@@ -1046,15 +1110,15 @@ Philipp Stölzl has an answer, and it’s yellow: emoji yellow; the yellow of ac
         </item>
         <item>
             <title><![CDATA[No, I’m not dead, I’m resting]]></title>
-            <description><![CDATA[By Michael Palin]]></description>
+            <description><![CDATA[Comedian’s notebook]]></description>
             <link>https://spectator.com/article/no-im-not-dead-im-resting/</link>
             <guid isPermaLink="true">https://spectator.com/article/no-im-not-dead-im-resting/</guid>
             <dc:creator><![CDATA[Michael Palin]]></dc:creator>
             <pubDate>Thu, 10 Dec 2026 11:00:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Robert Harris on his fascination with how power works]]></title>
-            <description><![CDATA[‘Ideology inevitably leads to disaster’]]></description>
+            <title><![CDATA[‘Ideology inevitably leads to disaster’: Robert Harris on his fascination with how power works]]></title>
+            <description><![CDATA[By Michael Gove]]></description>
             <link>https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/</link>
             <guid isPermaLink="true">https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/</guid>
             <dc:creator><![CDATA[Michael Gove]]></dc:creator>
@@ -3966,70 +4030,6 @@ That’s not all. Unlike almost every other university in the country, Arden is 
             <link>https://spectator.com/article/has-the-air-fryer-had-its-day/</link>
             <guid isPermaLink="true">https://spectator.com/article/has-the-air-fryer-had-its-day/</guid>
             <dc:creator><![CDATA[Zoe Strimpel]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The bottom line: no people, no money]]></title>
-            <description><![CDATA[By Lionel Shriver]]></description>
-            <link>https://spectator.com/article/the-bottom-line-no-people-no-money/?homepage-tracking=magazine_minor-featured-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-bottom-line-no-people-no-money/?homepage-tracking=magazine_minor-featured-1</guid>
-            <dc:creator><![CDATA[Lionel Shriver]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The wicked theft of the Aladdin story]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/the-wicked-theft-of-the-aladdin-story/?homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-wicked-theft-of-the-aladdin-story/?homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Clemmie Read]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why ‘peace in our time’ was Neville Chamberlain’s only option]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/why-peace-in-our-time-was-neville-chamberlains-only-option/?homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-peace-in-our-time-was-neville-chamberlains-only-option/?homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Simon Heffer]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The dangerous fantasy of GTA VI]]></title>
-            <description><![CDATA[Playing games]]></description>
-            <link>https://spectator.com/article/the-dangerous-fantasy-of-gta-vi/?homepage-tracking=magazine_minor-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-dangerous-fantasy-of-gta-vi/?homepage-tracking=magazine_minor-article-3</guid>
-            <dc:creator><![CDATA[Rob Henderson]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[We’re Schrödinger’s overstayers in the EU – and we’re not alone]]></title>
-            <description><![CDATA[By Kris Hicks]]></description>
-            <link>https://spectator.com/article/were-schrodingers-overstayers-in-the-eu-and-were-not-alone/</link>
-            <guid isPermaLink="true">https://spectator.com/article/were-schrodingers-overstayers-in-the-eu-and-were-not-alone/</guid>
-            <dc:creator><![CDATA[Kris Hicks]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is Pat Cummins telling the truth about sandpapergate?]]></title>
-            <description><![CDATA[By Mike Jakeman]]></description>
-            <link>https://spectator.com/article/is-pat-cummins-telling-the-truth-about-sandpapergate/</link>
-            <guid isPermaLink="true">https://spectator.com/article/is-pat-cummins-telling-the-truth-about-sandpapergate/</guid>
-            <dc:creator><![CDATA[Mike Jakeman]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is Vox doing so well in Spain?]]></title>
-            <description><![CDATA[By Jim Lawley]]></description>
-            <link>https://spectator.com/article/why-is-vox-doing-so-well-in-spain/</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-is-vox-doing-so-well-in-spain/</guid>
-            <dc:creator><![CDATA[Jim Lawley]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reintroducing national service is a terrible idea]]></title>
-            <description><![CDATA[By Alexander Baker]]></description>
-            <link>https://spectator.com/article/reintroducing-national-service-would-be-a-terrible-idea/</link>
-            <guid isPermaLink="true">https://spectator.com/article/reintroducing-national-service-would-be-a-terrible-idea/</guid>
-            <dc:creator><![CDATA[Alexander Baker]]></dc:creator>
             <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
         </item>
     </channel>

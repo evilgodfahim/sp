@@ -4,10 +4,106 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 08:09:20 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 15:30:38 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 08:09:20 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Andy Burnham’s Ten-Year Plan won’t last ten minutes]]></title>
+            <description><![CDATA[By Tali Fraser]]></description>
+            <link>https://spectator.com/article/andy-burnhams-ten-year-plan-wont-last-ten-minutes/</link>
+            <guid isPermaLink="true">https://spectator.com/article/andy-burnhams-ten-year-plan-wont-last-ten-minutes/</guid>
+            <dc:creator><![CDATA[Tali Fraser]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Burnham’s Ten Year speech was ToyTown politics on steroids]]></title>
+            <description><![CDATA[By James Heale]]></description>
+            <link>https://spectator.com/article/burnhams-ten-year-speech-was-toytown-politics-on-steroids/</link>
+            <guid isPermaLink="true">https://spectator.com/article/burnhams-ten-year-speech-was-toytown-politics-on-steroids/</guid>
+            <dc:creator><![CDATA[James Heale]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Burnham’s BBC poll tax will break the justice system]]></title>
+            <description><![CDATA[By Andi Hoxhaj]]></description>
+            <link>https://spectator.com/article/burnhams-bbc-poll-tax-will-break-the-justice-system/</link>
+            <guid isPermaLink="true">https://spectator.com/article/burnhams-bbc-poll-tax-will-break-the-justice-system/</guid>
+            <dc:creator><![CDATA[Andi Hoxhaj]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[No, I’m not dead, I’m resting]]></title>
+            <description><![CDATA[By Michael Palin]]></description>
+            <link>https://spectator.com/article/no-im-not-dead-im-resting/?homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/no-im-not-dead-im-resting/?homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Michael Palin]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Westminster needs more political advisers]]></title>
+            <description><![CDATA[Spads]]></description>
+            <link>https://spectator.com/article/westminster-needs-more-political-advisers/?homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/westminster-needs-more-political-advisers/?homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Matt Pound]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How Tehran won the American midterms]]></title>
+            <description><![CDATA[Iran war]]></description>
+            <link>https://spectator.com/article/how-tehran-won-the-midterms/?homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-tehran-won-the-midterms/?homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Daniel McCarthy]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Line of Duty stopped reflecting modern Britain years ago]]></title>
+            <description><![CDATA[Law and order]]></description>
+            <link>https://spectator.com/article/line-of-duty-stopped-reflecting-modern-britain-years-ago/?homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/line-of-duty-stopped-reflecting-modern-britain-years-ago/?homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Stephen Daisley]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The stupidity of Reform’s attack on BBC orchestras]]></title>
+            <description><![CDATA[By Philip Clark]]></description>
+            <link>https://spectator.com/article/the-stupidity-of-reforms-attack-on-bbc-orchestras/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-stupidity-of-reforms-attack-on-bbc-orchestras/</guid>
+            <dc:creator><![CDATA[Philip Clark]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Burnham is right to scrap carbon capture funding]]></title>
+            <description><![CDATA[By Matthew Lynn]]></description>
+            <link>https://spectator.com/article/burnham-is-right-to-scrap-carbon-capture-funding/</link>
+            <guid isPermaLink="true">https://spectator.com/article/burnham-is-right-to-scrap-carbon-capture-funding/</guid>
+            <dc:creator><![CDATA[Matthew Lynn]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why does Burnham want to abolish the Lords?]]></title>
+            <description><![CDATA[By Isabel Hardman]]></description>
+            <link>https://spectator.com/article/why-does-burnham-want-to-abolish-the-lords/</link>
+            <guid isPermaLink="true">https://spectator.com/article/why-does-burnham-want-to-abolish-the-lords/</guid>
+            <dc:creator><![CDATA[Isabel Hardman]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Watch: Badenoch blasts Burnham’s Ten-Year Plan]]></title>
+            <description><![CDATA[By Steerpike]]></description>
+            <link>https://spectator.com/article/watch-badenoch-blasts-burnhams-ten-year-plan/</link>
+            <guid isPermaLink="true">https://spectator.com/article/watch-badenoch-blasts-burnhams-ten-year-plan/</guid>
+            <dc:creator><![CDATA[Steerpike]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Has the Bank forgotten about inflation again?]]></title>
+            <description><![CDATA[By Michael Simmons]]></description>
+            <link>https://spectator.com/article/has-the-bank-forgotten-about-inflation-again/</link>
+            <guid isPermaLink="true">https://spectator.com/article/has-the-bank-forgotten-about-inflation-again/</guid>
+            <dc:creator><![CDATA[Michael Simmons]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 15:30:38 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[I found out I was nominated for the Booker, dropped my sandwich and stepped in it]]></title>
             <description><![CDATA[Novelist’s Notebook]]></description>
@@ -82,7 +178,7 @@
         </item>
         <item>
             <title><![CDATA[Dune: Part Three is breathtakingly visionary entertainment]]></title>
-            <description><![CDATA[Cinema]]></description>
+            <description><![CDATA[Denis Villeneuve’s Dune sequel, the third and (supposedly) last in his trilogy, comes with one advantage and one disadvantage when it hits cinemas this Christmas. It has attracted acres of free publicity due to the announcement that Robert Pattinson, who features as the shape-shifting, eyebrowless assassin Scytale in this picture, will be playing James Bond for Villeneuve: cue dozens of thinkpieces (of which this review will not be one) about what can be gleaned about Pattinson and Villeneuve’s approach for their 007 film. But it is opening against the Avengers: Doomsday picture, which is almost certain to take the box-office crown, so hysterical was the hype engendered by the Marvel machine.]]></description>
             <link>https://spectator.com/article/dune-part-three-breathtakingly-visionary-entertainment/</link>
             <guid isPermaLink="true">https://spectator.com/article/dune-part-three-breathtakingly-visionary-entertainment/</guid>
             <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
@@ -162,7 +258,7 @@
         </item>
         <item>
             <title><![CDATA[Will the rise of AI bring back the concept of the soul?]]></title>
-            <description><![CDATA[Technology]]></description>
+            <description><![CDATA[By Douglas Murray]]></description>
             <link>https://spectator.com/article/will-the-rise-of-ai-bring-back-the-concept-of-the-soul/</link>
             <guid isPermaLink="true">https://spectator.com/article/will-the-rise-of-ai-bring-back-the-concept-of-the-soul/</guid>
             <dc:creator><![CDATA[Douglas Murray]]></dc:creator>
@@ -178,7 +274,7 @@
         </item>
         <item>
             <title><![CDATA[How British public schools won and lost the oligarch millions]]></title>
-            <description><![CDATA[Class action]]></description>
+            <description><![CDATA[By Owen Matthews]]></description>
             <link>https://spectator.com/article/how-british-public-schools-lost-the-oligarch-cash/</link>
             <guid isPermaLink="true">https://spectator.com/article/how-british-public-schools-lost-the-oligarch-cash/</guid>
             <dc:creator><![CDATA[Owen Matthews]]></dc:creator>
@@ -194,7 +290,7 @@
         </item>
         <item>
             <title><![CDATA[Take adults off social media too]]></title>
-            <description><![CDATA[Screen freeze]]></description>
+            <description><![CDATA[By Chas Newkey-Burden]]></description>
             <link>https://spectator.com/article/take-adults-off-social-media-while-youre-at-it-andy/</link>
             <guid isPermaLink="true">https://spectator.com/article/take-adults-off-social-media-while-youre-at-it-andy/</guid>
             <dc:creator><![CDATA[Chas Newkey-Burden]]></dc:creator>
@@ -1110,7 +1206,7 @@ Philipp Stölzl has an answer, and it’s yellow: emoji yellow; the yellow of ac
         </item>
         <item>
             <title><![CDATA[No, I’m not dead, I’m resting]]></title>
-            <description><![CDATA[Comedian’s notebook]]></description>
+            <description><![CDATA[By Michael Palin]]></description>
             <link>https://spectator.com/article/no-im-not-dead-im-resting/</link>
             <guid isPermaLink="true">https://spectator.com/article/no-im-not-dead-im-resting/</guid>
             <dc:creator><![CDATA[Michael Palin]]></dc:creator>
@@ -3935,102 +4031,6 @@ That’s not all. Unlike almost every other university in the country, Arden is 
             <guid isPermaLink="true">https://spectator.com/article/reintroducing-national-service-would-be-a-terrible-idea/?homepage-tracking=magazine_minor-article-2</guid>
             <dc:creator><![CDATA[Alexander Baker]]></dc:creator>
             <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Curiouser and curiouser: Christmas gift books]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/curiouser-and-curiouser-christmas-gift-books/?homepage-tracking=magazine_minor-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/curiouser-and-curiouser-christmas-gift-books/?homepage-tracking=magazine_minor-article-3</guid>
-            <dc:creator><![CDATA[Marcus Berkmann]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The problem with celebrating Athelstan]]></title>
-            <description><![CDATA[By Charles Steel]]></description>
-            <link>https://spectator.com/article/the-problem-with-celebrating-athelstan/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-problem-with-celebrating-athelstan/</guid>
-            <dc:creator><![CDATA[Charles Steel]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Putin’s Russia has created a modern-day Minotaur]]></title>
-            <description><![CDATA[By Ani Chkhikvadze]]></description>
-            <link>https://spectator.com/article/putins-russia-has-created-a-modern-day-minotaur/</link>
-            <guid isPermaLink="true">https://spectator.com/article/putins-russia-has-created-a-modern-day-minotaur/</guid>
-            <dc:creator><![CDATA[Ani Chkhikvadze]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Trendy Vicar]]></title>
-            <description><![CDATA[By Anonymous]]></description>
-            <link>https://spectator.com/article/the-trendy-vicar/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-trendy-vicar/</guid>
-            <dc:creator><![CDATA[Anonymous]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Multiple nannies are the new status symbol]]></title>
-            <description><![CDATA[By Arabella Byrne]]></description>
-            <link>https://spectator.com/article/multiple-nannies-are-the-new-status-symbol/?homepage-tracking=magazine_minor-featured-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/multiple-nannies-are-the-new-status-symbol/?homepage-tracking=magazine_minor-featured-1</guid>
-            <dc:creator><![CDATA[Arabella Byrne]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The beauty of artists’ studios]]></title>
-            <description><![CDATA[Exhibitions]]></description>
-            <link>https://spectator.com/article/the-beauty-of-artists-studios/?homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-beauty-of-artists-studios/?homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Hermione Eyre]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 09:05:47 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why November’s ‘Super Beaver Moon’ is so enthralling]]></title>
-            <description><![CDATA[By Debbie Hayton]]></description>
-            <link>https://spectator.com/article/why-novembers-super-beaver-moon-is-so-enthralling/</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-novembers-super-beaver-moon-is-so-enthralling/</guid>
-            <dc:creator><![CDATA[Debbie Hayton]]></dc:creator>
-            <pubDate>Sun, 22 Nov 2026 01:49:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The world is a much poorer place because of John Maynard Keynes]]></title>
-            <description><![CDATA[By Toby Young]]></description>
-            <link>https://spectator.com/article/the-world-is-a-much-poorer-place-because-of-john-maynard-keynes/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-world-is-a-much-poorer-place-because-of-john-maynard-keynes/</guid>
-            <dc:creator><![CDATA[Toby Young]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 21:21:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The bottom line: no people, no money]]></title>
-            <description><![CDATA[By Lionel Shriver]]></description>
-            <link>https://spectator.com/article/the-bottom-line-no-people-no-money/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-bottom-line-no-people-no-money/</guid>
-            <dc:creator><![CDATA[Lionel Shriver]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 21:21:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why women don’t trust the police]]></title>
-            <description><![CDATA[By Julie Burchill]]></description>
-            <link>https://spectator.com/article/why-women-dont-trust-the-police/</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-women-dont-trust-the-police/</guid>
-            <dc:creator><![CDATA[Julie Burchill]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Has Burnham bottled it?]]></title>
-            <description><![CDATA[By William Atkinson]]></description>
-            <link>https://spectator.com/article/has-burnham-bottled-it/</link>
-            <guid isPermaLink="true">https://spectator.com/article/has-burnham-bottled-it/</guid>
-            <dc:creator><![CDATA[William Atkinson]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Has the air fryer had its day?]]></title>
-            <description><![CDATA[By Zoe Strimpel]]></description>
-            <link>https://spectator.com/article/has-the-air-fryer-had-its-day/</link>
-            <guid isPermaLink="true">https://spectator.com/article/has-the-air-fryer-had-its-day/</guid>
-            <dc:creator><![CDATA[Zoe Strimpel]]></dc:creator>
-            <pubDate>Sat, 21 Nov 2026 07:52:53 GMT</pubDate>
         </item>
     </channel>
 </rss>

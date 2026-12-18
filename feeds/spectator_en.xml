@@ -4,10 +4,42 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 13:31:20 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 18:31:36 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 13:31:20 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 18:31:36 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Burnham’s plan to scrap the Lords is the worst of all worlds]]></title>
+            <description><![CDATA[Politics]]></description>
+            <link>https://spectator.com/article/burnhams-plan-to-scrap-the-lords-is-the-worst-of-all-worlds/?homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/burnhams-plan-to-scrap-the-lords-is-the-worst-of-all-worlds/?homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Toby Young]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 18:31:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Revealed: Rupert Lowe endorses anti-Semitic book]]></title>
+            <description><![CDATA[Reality Check]]></description>
+            <link>https://spectator.com/article/revealed-rupert-lowe-endorses-anti-semitic-book/?homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/revealed-rupert-lowe-endorses-anti-semitic-book/?homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[John Power]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 18:31:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Does the Ten-Year Plan mean a 2027 election?]]></title>
+            <description><![CDATA[By Tim Shipman]]></description>
+            <link>https://spectator.com/article/does-the-ten-year-plan-mean-a-2027-election/</link>
+            <guid isPermaLink="true">https://spectator.com/article/does-the-ten-year-plan-mean-a-2027-election/</guid>
+            <dc:creator><![CDATA[Tim Shipman]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 18:31:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The grooming gangs scandal is the great hate crime of our era]]></title>
+            <description><![CDATA[By Brendan O’Neill]]></description>
+            <link>https://spectator.com/article/the-grooming-gangs-scandal-is-the-great-hate-crime-of-our-era/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-grooming-gangs-scandal-is-the-great-hate-crime-of-our-era/</guid>
+            <dc:creator><![CDATA[Brendan O’Neill]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 18:31:36 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Matt Hancock splits from Gina Coladangelo]]></title>
             <description><![CDATA[By Steerpike]]></description>
@@ -4003,38 +4035,6 @@ That’s not all. Unlike almost every other university in the country, Arden is 
             <guid isPermaLink="true">https://spectator.com/article/what-can-i-expect-from-death/</guid>
             <dc:creator><![CDATA[Lloyd Evans]]></dc:creator>
             <pubDate>Tue, 24 Nov 2026 11:51:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[My spooky nights in a 13th-century château]]></title>
-            <description><![CDATA[Still life]]></description>
-            <link>https://spectator.com/article/my-spooky-nights-in-a-13th-century-chateau/</link>
-            <guid isPermaLink="true">https://spectator.com/article/my-spooky-nights-in-a-13th-century-chateau/</guid>
-            <dc:creator><![CDATA[Catriona Olding]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 11:51:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Burnham may regret staking his political capital on Brexit]]></title>
-            <description><![CDATA[By Isabel Hardman]]></description>
-            <link>https://spectator.com/article/burnham-may-regret-staking-his-political-capital-on-brexit/</link>
-            <guid isPermaLink="true">https://spectator.com/article/burnham-may-regret-staking-his-political-capital-on-brexit/</guid>
-            <dc:creator><![CDATA[Isabel Hardman]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 01:24:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Good riddance Natural England]]></title>
-            <description><![CDATA[By Andrew Watts]]></description>
-            <link>https://spectator.com/article/ill-be-glad-to-see-the-back-of-natural-england/</link>
-            <guid isPermaLink="true">https://spectator.com/article/ill-be-glad-to-see-the-back-of-natural-england/</guid>
-            <dc:creator><![CDATA[Andrew Watts]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 01:24:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Universities are in a mess of their own making over EU students]]></title>
-            <description><![CDATA[By Joanna Williams]]></description>
-            <link>https://spectator.com/article/universities-are-in-a-mess-of-their-own-making-over-eu-students/</link>
-            <guid isPermaLink="true">https://spectator.com/article/universities-are-in-a-mess-of-their-own-making-over-eu-students/</guid>
-            <dc:creator><![CDATA[Joanna Williams]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 01:24:43 GMT</pubDate>
         </item>
     </channel>
 </rss>

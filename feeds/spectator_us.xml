@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 20:10:33 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:03:36 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 20:10:33 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 00:03:36 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[It’s time for Trump to dump Lutnick]]></title>
+            <description><![CDATA[By Jacob Heilbrunn]]></description>
+            <link>https://spectator.com/article/its-time-for-trump-to-dump-lutnick/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/its-time-for-trump-to-dump-lutnick/?edition=us</guid>
+            <dc:creator><![CDATA[Jacob Heilbrunn]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 00:03:36 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Rupert Murdoch was the original ‘disruptor’]]></title>
             <description><![CDATA[Playwright's notebook]]></description>
@@ -4028,14 +4036,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/down-with-strunk-and-white/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/down-with-strunk-and-white/?edition=us</guid>
             <dc:creator><![CDATA[Peter Wood]]></dc:creator>
-            <pubDate>Tue, 27 Oct 2026 23:22:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kylian Mbappé is right about Mao. So why has he apologized?]]></title>
-            <description><![CDATA[By Jawad Iqbal]]></description>
-            <link>https://spectator.com/article/kylian-mbappe-is-right-about-mao-so-why-has-he-apologised/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/kylian-mbappe-is-right-about-mao-so-why-has-he-apologised/?edition=us</guid>
-            <dc:creator><![CDATA[Jawad Iqbal]]></dc:creator>
             <pubDate>Tue, 27 Oct 2026 23:22:33 GMT</pubDate>
         </item>
     </channel>

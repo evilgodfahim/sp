@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 14:59:14 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 19:06:15 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 14:59:14 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 19:06:15 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Will the House of York become the House of Dubai?]]></title>
+            <description><![CDATA[By Alexander Larman]]></description>
+            <link>https://spectator.com/article/will-the-house-of-york-become-the-house-of-dubai/</link>
+            <guid isPermaLink="true">https://spectator.com/article/will-the-house-of-york-become-the-house-of-dubai/</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 19:06:15 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Burnham’s Lords abolition is a constitutional contradiction]]></title>
             <description><![CDATA[By Nicholas Barber]]></description>
@@ -4022,14 +4030,6 @@ That’s not all. Unlike almost every other university in the country, Arden is 
             <link>https://spectator.com/article/the-classical-album-everyones-been-talking-about/?homepage-tracking=high_density-article-3</link>
             <guid isPermaLink="true">https://spectator.com/article/the-classical-album-everyones-been-talking-about/?homepage-tracking=high_density-article-3</guid>
             <dc:creator><![CDATA[Richard Bratby]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 15:11:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A nasty power struggle is taking place inside China]]></title>
-            <description><![CDATA[Chen Jining]]></description>
-            <link>https://spectator.com/article/a-power-struggle-is-taking-place-inside-china/</link>
-            <guid isPermaLink="true">https://spectator.com/article/a-power-struggle-is-taking-place-inside-china/</guid>
-            <dc:creator><![CDATA[Francis Pike]]></dc:creator>
             <pubDate>Wed, 25 Nov 2026 15:11:30 GMT</pubDate>
         </item>
     </channel>

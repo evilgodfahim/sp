@@ -4,10 +4,34 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 08:55:10 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:59:14 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 08:55:10 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 14:59:14 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Burnham’s Lords abolition is a constitutional contradiction]]></title>
+            <description><![CDATA[By Nicholas Barber]]></description>
+            <link>https://spectator.com/article/burnhams-lords-abolition-will-cause-constitutional-confusion/</link>
+            <guid isPermaLink="true">https://spectator.com/article/burnhams-lords-abolition-will-cause-constitutional-confusion/</guid>
+            <dc:creator><![CDATA[Nicholas Barber]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 14:59:14 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Was the Serbian TNT factory blast an act of Russian sabotage?]]></title>
+            <description><![CDATA[By Lisa Haseldine]]></description>
+            <link>https://spectator.com/article/was-the-serbian-tnt-factory-blast-an-act-of-russian-sabotage/</link>
+            <guid isPermaLink="true">https://spectator.com/article/was-the-serbian-tnt-factory-blast-an-act-of-russian-sabotage/</guid>
+            <dc:creator><![CDATA[Lisa Haseldine]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 14:59:14 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The unintended consequences of ‘anti-racism’ training]]></title>
+            <description><![CDATA[Social work]]></description>
+            <link>https://spectator.com/article/the-unintended-consequences-of-anti-racism-training/?homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-unintended-consequences-of-anti-racism-training/?homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Rosie Lewis]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 14:59:14 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The true cost of ripping up Net Zero]]></title>
             <description><![CDATA[By Andy Mayer]]></description>
@@ -4006,30 +4030,6 @@ That’s not all. Unlike almost every other university in the country, Arden is 
             <link>https://spectator.com/article/a-power-struggle-is-taking-place-inside-china/</link>
             <guid isPermaLink="true">https://spectator.com/article/a-power-struggle-is-taking-place-inside-china/</guid>
             <dc:creator><![CDATA[Francis Pike]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 15:11:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The wicked theft of the Aladdin story]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/the-wicked-theft-of-the-aladdin-story/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-wicked-theft-of-the-aladdin-story/</guid>
-            <dc:creator><![CDATA[Clemmie Read]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 15:11:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why ‘peace in our time’ was Neville Chamberlain’s only option]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/why-peace-in-our-time-was-neville-chamberlains-only-option/</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-peace-in-our-time-was-neville-chamberlains-only-option/</guid>
-            <dc:creator><![CDATA[Simon Heffer]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 15:11:30 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Get me out of here! I’ve fallen in love with Wayne Rooney]]></title>
-            <description><![CDATA[By Julie Burchill]]></description>
-            <link>https://spectator.com/article/get-me-out-of-here-ive-fallen-in-love-with-wayne-rooney/</link>
-            <guid isPermaLink="true">https://spectator.com/article/get-me-out-of-here-ive-fallen-in-love-with-wayne-rooney/</guid>
-            <dc:creator><![CDATA[Julie Burchill]]></dc:creator>
             <pubDate>Wed, 25 Nov 2026 15:11:30 GMT</pubDate>
         </item>
     </channel>

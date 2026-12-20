@@ -4,10 +4,26 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 23:42:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 02:56:05 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 23:42:27 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 02:56:05 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[France doesn’t want another Thatcher]]></title>
+            <description><![CDATA[By Gavin Mortimer]]></description>
+            <link>https://spectator.com/article/france-doesnt-want-another-thatcher/</link>
+            <guid isPermaLink="true">https://spectator.com/article/france-doesnt-want-another-thatcher/</guid>
+            <dc:creator><![CDATA[Gavin Mortimer]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 02:56:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The unintended consequences of ‘anti-racism’ training]]></title>
+            <description><![CDATA[By Rosie Lewis]]></description>
+            <link>https://spectator.com/article/the-unintended-consequences-of-anti-racism-training/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-unintended-consequences-of-anti-racism-training/</guid>
+            <dc:creator><![CDATA[Rosie Lewis]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 02:56:05 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Putin wants to make it harder to trace his shadow fleet]]></title>
             <description><![CDATA[Arctic strategy]]></description>
@@ -4014,22 +4030,6 @@ That’s not all. Unlike almost every other university in the country, Arden is 
             <link>https://spectator.com/article/can-brexit-revitalise-reform/</link>
             <guid isPermaLink="true">https://spectator.com/article/can-brexit-revitalise-reform/</guid>
             <dc:creator><![CDATA[James Heale]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 21:45:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kemi Badenoch eviscerates Andy Burnham over No. 10 influencers stunt]]></title>
-            <description><![CDATA[Bad influence]]></description>
-            <link>https://spectator.com/article/kemi-badenoch-eviscerates-andy-burnham-over-no-10-influencers-stunt/</link>
-            <guid isPermaLink="true">https://spectator.com/article/kemi-badenoch-eviscerates-andy-burnham-over-no-10-influencers-stunt/</guid>
-            <dc:creator><![CDATA[Noa Hoffman]]></dc:creator>
-            <pubDate>Tue, 24 Nov 2026 21:45:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Timms report does not go far enough]]></title>
-            <description><![CDATA[Welfare state]]></description>
-            <link>https://spectator.com/article/the-timms-report-does-not-go-far-enough/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-timms-report-does-not-go-far-enough/</guid>
-            <dc:creator><![CDATA[Michael Simmons]]></dc:creator>
             <pubDate>Tue, 24 Nov 2026 21:45:21 GMT</pubDate>
         </item>
     </channel>

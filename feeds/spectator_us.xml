@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 01:49:05 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:08:00 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 01:49:05 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 08:08:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The peptides market is exploding – but are they safe?]]></title>
+            <description><![CDATA[By Charles Cornish-Dale]]></description>
+            <link>https://spectator.com/article/use-peptides-growing-rapidly-safe/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/use-peptides-growing-rapidly-safe/?edition=us</guid>
+            <dc:creator><![CDATA[Charles Cornish-Dale]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 08:08:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[An oenophile’s guide to holiday drinking]]></title>
             <description><![CDATA[By Roger Kimball]]></description>
@@ -4028,14 +4036,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/what-spinoza-got-right-and-wrong/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
             <guid isPermaLink="true">https://spectator.com/article/what-spinoza-got-right-and-wrong/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
             <dc:creator><![CDATA[Alan Bekhor]]></dc:creator>
-            <pubDate>Thu, 29 Oct 2026 23:48:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[In pictures: Murdoch’s World]]></title>
-            <description><![CDATA[By Lukas Degutis]]></description>
-            <link>https://spectator.com/article/in-pictures-murdochs-world/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/in-pictures-murdochs-world/?edition=us</guid>
-            <dc:creator><![CDATA[Lukas Degutis]]></dc:creator>
             <pubDate>Thu, 29 Oct 2026 23:48:16 GMT</pubDate>
         </item>
     </channel>

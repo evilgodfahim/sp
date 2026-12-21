@@ -4,10 +4,74 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 08:08:04 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 18:26:15 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 08:08:04 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[I was a fool to give my NHS GP another chance]]></title>
+            <description><![CDATA[By Stephen Pollard]]></description>
+            <link>https://spectator.com/article/i-was-a-fool-to-give-my-nhs-gp-another-chance/</link>
+            <guid isPermaLink="true">https://spectator.com/article/i-was-a-fool-to-give-my-nhs-gp-another-chance/</guid>
+            <dc:creator><![CDATA[Stephen Pollard]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The truth about migrant crime convictions]]></title>
+            <description><![CDATA[By John Power]]></description>
+            <link>https://spectator.com/article/the-truth-about-migrant-crime-convictions/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-truth-about-migrant-crime-convictions/</guid>
+            <dc:creator><![CDATA[John Power]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The truth about migrant crime convictions]]></title>
+            <description><![CDATA[Reality Check]]></description>
+            <link>https://spectator.com/article/the-truth-about-migrant-crime-convictions/?homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-truth-about-migrant-crime-convictions/?homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[John Power]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[I was a fool to give my NHS GP another chance]]></title>
+            <description><![CDATA[Healthcare]]></description>
+            <link>https://spectator.com/article/i-was-a-fool-to-give-my-nhs-gp-another-chance/?homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/i-was-a-fool-to-give-my-nhs-gp-another-chance/?homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Stephen Pollard]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why won’t the BBC reveal how much it spent on its summer advert?]]></title>
+            <description><![CDATA[Extravaganza]]></description>
+            <link>https://spectator.com/article/why-wont-the-bbc-reveal-how-much-it-spent-on-its-summer-advert/?homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/why-wont-the-bbc-reveal-how-much-it-spent-on-its-summer-advert/?homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Jonathan Sacerdoti]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Rowan Williams’s outburst against J.K. Rowling is most unbecoming]]></title>
+            <description><![CDATA[By Brendan O’Neill]]></description>
+            <link>https://spectator.com/article/rowan-williamss-outburst-against-j-k-rowling-is-most-unbecoming/</link>
+            <guid isPermaLink="true">https://spectator.com/article/rowan-williamss-outburst-against-j-k-rowling-is-most-unbecoming/</guid>
+            <dc:creator><![CDATA[Brendan O’Neill]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Michael Jackson and Justin Bieber owe it all to Frankie Valli]]></title>
+            <description><![CDATA[By Paul Burke]]></description>
+            <link>https://spectator.com/article/michael-jackson-and-justin-bieber-owe-it-all-to-frankie-valli/</link>
+            <guid isPermaLink="true">https://spectator.com/article/michael-jackson-and-justin-bieber-owe-it-all-to-frankie-valli/</guid>
+            <dc:creator><![CDATA[Paul Burke]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The revolutionary link between winter and Stonehenge]]></title>
+            <description><![CDATA[By Mike Pitts]]></description>
+            <link>https://spectator.com/article/the-revolutionary-link-between-winter-and-stonehenge/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-revolutionary-link-between-winter-and-stonehenge/</guid>
+            <dc:creator><![CDATA[Mike Pitts]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 18:26:15 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Whatever happened to Barry Sheene?]]></title>
             <description><![CDATA[By Paul Burke]]></description>
@@ -18,11 +82,7 @@
         </item>
         <item>
             <title><![CDATA[Why I love Christmas University Challenge]]></title>
-            <description><![CDATA[In this season of supposed goodwill, I can’t help being excited about one annual guilty pleasure of late December: the schadenfreude of watching Britain’s eminent alumni squirm on Christmas University Challenge.
-
-
-
-‘Say no!’ would be my advice to anyone successful enough in their career to be invited onto one of the teams. It must be flattering to be asked, and tempting to say yes. Someone at the BBC must think you’re an egghead worthy of inclusion. But just because you graduated 43 years ago with a 2:1 and went on to have a highly successful career ‘in your own field’, with a handful of BAFTA nominations, doesn’t mean you’ll be any good on the bonus questions – as many have discovered, to their lasting embarrassment.]]></description>
+            <description><![CDATA[By Ysenda Maxtone Graham]]></description>
             <link>https://spectator.com/article/why-i-love-christmas-university-challenge/</link>
             <guid isPermaLink="true">https://spectator.com/article/why-i-love-christmas-university-challenge/</guid>
             <dc:creator><![CDATA[Ysenda Maxtone Graham]]></dc:creator>
@@ -3967,74 +4027,6 @@ Alas, anyone looking for a contemporary equivalent of Picasso’s ‘Guernica’
             <guid isPermaLink="true">https://spectator.com/article/haters-gonna-hate-which-i-love/</guid>
             <dc:creator><![CDATA[Julie Burchill]]></dc:creator>
             <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Britain should be ashamed of its sham universities]]></title>
-            <description><![CDATA[Nestled in an industrial estate just outside Coventry, Arden University might well be Britain’s most inconspicuous educational establishment. But if you consider a university to be a business (and Arden clearly does), it is arguably the best performing in the country. The figures are striking: Arden was given the permanent power to award degrees in 2021 and over the past decade has expanded its headcount from 2,000 students to just over 32,000. In other words, once a minnow, it now has more students than either Oxford or Cambridge.
-
-
-
-That’s not all. Unlike almost every other university in the country, Arden is a private, for-profit institution. Last year, it made a post-tax profit of over £64.]]></description>
-            <link>https://spectator.com/article/britain-should-be-ashamed-of-its-sham-universities/</link>
-            <guid isPermaLink="true">https://spectator.com/article/britain-should-be-ashamed-of-its-sham-universities/</guid>
-            <dc:creator><![CDATA[William Finlator]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Want to understand the economy? Play Grand Theft Auto]]></title>
-            <description><![CDATA[Game on]]></description>
-            <link>https://spectator.com/article/grand-theft-auto-vi-demands-a-protestant-work-ethic/?homepage-tracking=magazine-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/grand-theft-auto-vi-demands-a-protestant-work-ethic/?homepage-tracking=magazine-article-1</guid>
-            <dc:creator><![CDATA[Michael Simmons]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The highs and lows of my year as a taxi driver]]></title>
-            <description><![CDATA[Fare shake]]></description>
-            <link>https://spectator.com/article/the-highs-and-lows-of-my-year-as-a-taxi-driver/?homepage-tracking=magazine-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-highs-and-lows-of-my-year-as-a-taxi-driver/?homepage-tracking=magazine-article-2</guid>
-            <dc:creator><![CDATA[Andrew Watts]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Billionaires have a new obsession – buying dinosaur fossils]]></title>
-            <description><![CDATA[Jurassic perk]]></description>
-            <link>https://spectator.com/article/billionaires-have-a-new-obsession-buying-dinosaur-fossils/?homepage-tracking=magazine-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/billionaires-have-a-new-obsession-buying-dinosaur-fossils/?homepage-tracking=magazine-article-3</guid>
-            <dc:creator><![CDATA[Tali Fraser]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Revealed: the worst bench in Britain]]></title>
-            <description><![CDATA[Notes on....]]></description>
-            <link>https://spectator.com/article/revealed-the-worst-bench-in-britain/?homepage-tracking=magazine-article-4</link>
-            <guid isPermaLink="true">https://spectator.com/article/revealed-the-worst-bench-in-britain/?homepage-tracking=magazine-article-4</guid>
-            <dc:creator><![CDATA[John Connolly]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Burnham’s dad jokes couldn’t save him at PMQs]]></title>
-            <description><![CDATA[By Tali Fraser]]></description>
-            <link>https://spectator.com/article/burnhams-dad-jokes-couldnt-save-him-at-pmqs/</link>
-            <guid isPermaLink="true">https://spectator.com/article/burnhams-dad-jokes-couldnt-save-him-at-pmqs/</guid>
-            <dc:creator><![CDATA[Tali Fraser]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 23:55:09 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is Britain ready for war in 1,000 days?]]></title>
-            <description><![CDATA[By Simon Diggins]]></description>
-            <link>https://spectator.com/article/is-britain-ready-for-war-in-1000-days/</link>
-            <guid isPermaLink="true">https://spectator.com/article/is-britain-ready-for-war-in-1000-days/</guid>
-            <dc:creator><![CDATA[Simon Diggins]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 23:55:09 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Spectator Parliamentarian of the Year 2026, in pictures]]></title>
-            <description><![CDATA[By Steerpike]]></description>
-            <link>https://spectator.com/article/spectator-parliamentarian-of-the-year-2026-in-pictures/</link>
-            <guid isPermaLink="true">https://spectator.com/article/spectator-parliamentarian-of-the-year-2026-in-pictures/</guid>
-            <dc:creator><![CDATA[Steerpike]]></dc:creator>
-            <pubDate>Wed, 25 Nov 2026 23:55:09 GMT</pubDate>
         </item>
     </channel>
 </rss>

@@ -4,10 +4,58 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 08:14:24 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 16:21:13 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 08:14:24 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Why Britain needs an FBI]]></title>
+            <description><![CDATA[By Andrew Tettenborn]]></description>
+            <link>https://spectator.com/article/why-britain-needs-an-fbi/</link>
+            <guid isPermaLink="true">https://spectator.com/article/why-britain-needs-an-fbi/</guid>
+            <dc:creator><![CDATA[Andrew Tettenborn]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What’s in Andy Burnham’s library?]]></title>
+            <description><![CDATA[By Steerpike]]></description>
+            <link>https://spectator.com/article/whats-in-andy-burnhams-library/</link>
+            <guid isPermaLink="true">https://spectator.com/article/whats-in-andy-burnhams-library/</guid>
+            <dc:creator><![CDATA[Steerpike]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Labour officials fear for addresses in data hack]]></title>
+            <description><![CDATA[By Steerpike]]></description>
+            <link>https://spectator.com/article/labour-officials-fear-for-addresses-in-data-hack/</link>
+            <guid isPermaLink="true">https://spectator.com/article/labour-officials-fear-for-addresses-in-data-hack/</guid>
+            <dc:creator><![CDATA[Steerpike]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ed Miliband seems determined to upset Britain’s allies]]></title>
+            <description><![CDATA[By Stephen Pollard]]></description>
+            <link>https://spectator.com/article/ed-miliband-seems-determined-to-upset-britains-allies/</link>
+            <guid isPermaLink="true">https://spectator.com/article/ed-miliband-seems-determined-to-upset-britains-allies/</guid>
+            <dc:creator><![CDATA[Stephen Pollard]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Andy Burnham has killed my Christmas cheer]]></title>
+            <description><![CDATA[By Gareth Roberts]]></description>
+            <link>https://spectator.com/article/andy-burnham-has-killed-my-christmas-cheer/</link>
+            <guid isPermaLink="true">https://spectator.com/article/andy-burnham-has-killed-my-christmas-cheer/</guid>
+            <dc:creator><![CDATA[Gareth Roberts]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Who briefed against the King?]]></title>
+            <description><![CDATA[Crisis comms]]></description>
+            <link>https://spectator.com/article/who-briefed-against-the-king/</link>
+            <guid isPermaLink="true">https://spectator.com/article/who-briefed-against-the-king/</guid>
+            <dc:creator><![CDATA[Jawad Iqbal]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 16:21:13 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[What’s it like being responsible for a Christmas flop?]]></title>
             <description><![CDATA[Music]]></description>
@@ -34,7 +82,7 @@
         </item>
         <item>
             <title><![CDATA[Why new Christmas music is bad]]></title>
-            <description><![CDATA[Bah, humbug!]]></description>
+            <description><![CDATA[By Michael Hann]]></description>
             <link>https://spectator.com/article/why-new-christmas-music-is-bad/</link>
             <guid isPermaLink="true">https://spectator.com/article/why-new-christmas-music-is-bad/</guid>
             <dc:creator><![CDATA[Michael Hann]]></dc:creator>
@@ -3974,54 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/operas-in-concert-can-never-truly-satisfy/</link>
             <guid isPermaLink="true">https://spectator.com/article/operas-in-concert-can-never-truly-satisfy/</guid>
             <dc:creator><![CDATA[Richard Bratby]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The importance of labelling]]></title>
-            <description><![CDATA[By Hermione Eyre]]></description>
-            <link>https://spectator.com/article/the-importance-of-labelling/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-importance-of-labelling/</guid>
-            <dc:creator><![CDATA[Hermione Eyre]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The politics of the night sky]]></title>
-            <description><![CDATA[By Margaret Mitchell]]></description>
-            <link>https://spectator.com/article/the-politics-of-the-night-sky/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-politics-of-the-night-sky/</guid>
-            <dc:creator><![CDATA[Margaret Mitchell]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[My surreal stint as a newspaper agony aunt]]></title>
-            <description><![CDATA[Dolce Vita]]></description>
-            <link>https://spectator.com/article/my-surreal-stint-as-a-newspaper-agony-aunt/</link>
-            <guid isPermaLink="true">https://spectator.com/article/my-surreal-stint-as-a-newspaper-agony-aunt/</guid>
-            <dc:creator><![CDATA[Nicholas Farrell]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[My dark horses to follow this season]]></title>
-            <description><![CDATA[By Charlie Brooks]]></description>
-            <link>https://spectator.com/article/my-dark-horses-to-follow-this-season/</link>
-            <guid isPermaLink="true">https://spectator.com/article/my-dark-horses-to-follow-this-season/</guid>
-            <dc:creator><![CDATA[Charlie Brooks]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[EU students should pay higher university fees]]></title>
-            <description><![CDATA[By Lara Brown]]></description>
-            <link>https://spectator.com/article/eu-students-should-pay-higher-university-fees/</link>
-            <guid isPermaLink="true">https://spectator.com/article/eu-students-should-pay-higher-university-fees/</guid>
-            <dc:creator><![CDATA[Lara Brown]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The highs and lows of my year as a taxi driver]]></title>
-            <description><![CDATA[By Andrew Watts]]></description>
-            <link>https://spectator.com/article/the-highs-and-lows-of-my-year-as-a-taxi-driver/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-highs-and-lows-of-my-year-as-a-taxi-driver/</guid>
-            <dc:creator><![CDATA[Andrew Watts]]></dc:creator>
             <pubDate>Thu, 26 Nov 2026 06:03:33 GMT</pubDate>
         </item>
     </channel>

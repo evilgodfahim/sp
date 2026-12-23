@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 16:08:31 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 21:43:54 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 16:08:31 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 21:43:54 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Blasphemy laws are back in all but name]]></title>
+            <description><![CDATA[By Tom Slater]]></description>
+            <link>https://spectator.com/article/blasphemy-laws-are-back-in-all-but-name/</link>
+            <guid isPermaLink="true">https://spectator.com/article/blasphemy-laws-are-back-in-all-but-name/</guid>
+            <dc:creator><![CDATA[Tom Slater]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 21:43:54 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Labour briefing wars intensify]]></title>
             <description><![CDATA[Labour pains]]></description>
@@ -18,7 +26,7 @@
         </item>
         <item>
             <title><![CDATA[Clint Eastwood really was a legend]]></title>
-            <description><![CDATA[Film]]></description>
+            <description><![CDATA[By Alexander Larman]]></description>
             <link>https://spectator.com/article/clint-eastwood-really-was-a-legend/</link>
             <guid isPermaLink="true">https://spectator.com/article/clint-eastwood-really-was-a-legend/</guid>
             <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
@@ -34,7 +42,7 @@
         </item>
         <item>
             <title><![CDATA[Leave the bishops in the Lords]]></title>
-            <description><![CDATA[By Bijan Omrani]]></description>
+            <description><![CDATA[Politics]]></description>
             <link>https://spectator.com/article/leave-the-bishops-in-the-lords/</link>
             <guid isPermaLink="true">https://spectator.com/article/leave-the-bishops-in-the-lords/</guid>
             <dc:creator><![CDATA[Bijan Omrani]]></dc:creator>
@@ -4014,14 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/londons-best-food-is-stuck-in-the-1980s/</link>
             <guid isPermaLink="true">https://spectator.com/article/londons-best-food-is-stuck-in-the-1980s/</guid>
             <dc:creator><![CDATA[Matthew Bowles]]></dc:creator>
-            <pubDate>Fri, 27 Nov 2026 10:19:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How has London put up with the scourge of pedicabs for so long?]]></title>
-            <description><![CDATA[By Clarissa Hard]]></description>
-            <link>https://spectator.com/article/how-has-london-put-up-with-the-scourge-of-pedicabs-for-so-long/</link>
-            <guid isPermaLink="true">https://spectator.com/article/how-has-london-put-up-with-the-scourge-of-pedicabs-for-so-long/</guid>
-            <dc:creator><![CDATA[Clarissa Hard]]></dc:creator>
             <pubDate>Fri, 27 Nov 2026 10:19:41 GMT</pubDate>
         </item>
     </channel>

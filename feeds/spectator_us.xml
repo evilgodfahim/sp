@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 16:08:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 21:43:50 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 16:08:27 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 21:43:50 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The greatness of Patrick Stewart]]></title>
+            <description><![CDATA[By Alexander Larman]]></description>
+            <link>https://spectator.com/article/greatness-patrick-stewart-obituary/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/greatness-patrick-stewart-obituary/?edition=us</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 21:43:50 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Clint Eastwood really was a legend]]></title>
             <description><![CDATA[By Alexander Larman]]></description>
@@ -4019,14 +4027,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/explains-haley-stevens-despicable-betrayal-abdul-el-sayed/?edition=us</guid>
             <dc:creator><![CDATA[Jacob Heilbrunn]]></dc:creator>
             <pubDate>Sun, 01 Nov 2026 23:24:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Top of the charts]]></title>
-            <description><![CDATA[By James Gurney]]></description>
-            <link>https://spectator.com/article/top-of-the-charts/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/top-of-the-charts/?edition=us</guid>
-            <dc:creator><![CDATA[James Gurney]]></dc:creator>
-            <pubDate>Sun, 01 Nov 2026 15:37:03 GMT</pubDate>
         </item>
     </channel>
 </rss>

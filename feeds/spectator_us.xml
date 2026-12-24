@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 16:56:18 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 21:46:10 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 16:56:18 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 21:46:10 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Lonnie Bunch’s long march through the Smithsonian]]></title>
+            <description><![CDATA[By Roger Kimball]]></description>
+            <link>https://spectator.com/article/lonnie-bunchs-long-march-through-the-smithsonian/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/lonnie-bunchs-long-march-through-the-smithsonian/?edition=us</guid>
+            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 21:46:10 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[There’s nothing to match a great Victorian adventure story for sheer energy]]></title>
             <description><![CDATA[Books]]></description>
@@ -4018,14 +4026,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/the-midterm-madness-is-only-just-beginning/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/the-midterm-madness-is-only-just-beginning/?edition=us</guid>
             <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 11:51:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The true lesson of the Suez crisis]]></title>
-            <description><![CDATA[By Ioannes Chountis de Fabbri]]></description>
-            <link>https://spectator.com/article/the-true-lesson-of-the-suez-crisis/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-true-lesson-of-the-suez-crisis/?edition=us</guid>
-            <dc:creator><![CDATA[Ioannes Chountis de Fabbri]]></dc:creator>
             <pubDate>Mon, 02 Nov 2026 11:51:44 GMT</pubDate>
         </item>
     </channel>

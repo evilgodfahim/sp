@@ -4,10 +4,74 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 01:59:57 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 08:44:37 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 01:59:57 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Christmas behind the Iron Curtain]]></title>
+            <description><![CDATA[soviet tidings]]></description>
+            <link>https://spectator.com/article/it-was-christmas-1973-the-temperature-was-above-freezing-and-the-pavements-were-clear-of-the-recent-snow/</link>
+            <guid isPermaLink="true">https://spectator.com/article/it-was-christmas-1973-the-temperature-was-above-freezing-and-the-pavements-were-clear-of-the-recent-snow/</guid>
+            <dc:creator><![CDATA[Robert Service]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Let kids sip alcohol at Christmas]]></title>
+            <description><![CDATA[Drink up!]]></description>
+            <link>https://spectator.com/article/let-kids-sip-alcohol-at-christmas/</link>
+            <guid isPermaLink="true">https://spectator.com/article/let-kids-sip-alcohol-at-christmas/</guid>
+            <dc:creator><![CDATA[Andrew Tettenborn]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Casting spells in Harry Potter is harder than it looks]]></title>
+            <description><![CDATA[Actress’s notebook]]></description>
+            <link>https://spectator.com/article/casting-spells-in-harry-potter-is-harder-than-it-looks/</link>
+            <guid isPermaLink="true">https://spectator.com/article/casting-spells-in-harry-potter-is-harder-than-it-looks/</guid>
+            <dc:creator><![CDATA[Katherine Parkinson]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What the English Christmas owes to Wagner]]></title>
+            <description><![CDATA[Ring Cycle]]></description>
+            <link>https://spectator.com/article/what-the-english-christmas-owes-to-wagner/</link>
+            <guid isPermaLink="true">https://spectator.com/article/what-the-english-christmas-owes-to-wagner/</guid>
+            <dc:creator><![CDATA[Tanya Gold]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[When it comes to Christmas Day supper, there are no rules]]></title>
+            <description><![CDATA[Notes on...]]></description>
+            <link>https://spectator.com/article/when-it-comes-to-christmas-day-supper-there-are-no-rules/?homepage-tracking=high_density-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/when-it-comes-to-christmas-day-supper-there-are-no-rules/?homepage-tracking=high_density-article-1</guid>
+            <dc:creator><![CDATA[Ysenda Maxtone Graham]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Casting spells in Harry Potter is harder than it looks]]></title>
+            <description><![CDATA[Actress’s notebook]]></description>
+            <link>https://spectator.com/article/casting-spells-in-harry-potter-is-harder-than-it-looks/?homepage-tracking=high_density-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/casting-spells-in-harry-potter-is-harder-than-it-looks/?homepage-tracking=high_density-article-2</guid>
+            <dc:creator><![CDATA[Katherine Parkinson]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[J.K. Rowling’s haters can’t stand her popularity]]></title>
+            <description><![CDATA[By Gareth Roberts]]></description>
+            <link>https://spectator.com/article/j-k-rowlings-haters-cant-stand-her-popularity/</link>
+            <guid isPermaLink="true">https://spectator.com/article/j-k-rowlings-haters-cant-stand-her-popularity/</guid>
+            <dc:creator><![CDATA[Gareth Roberts]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What is the point of Christmas?]]></title>
+            <description><![CDATA[Present giving]]></description>
+            <link>https://spectator.com/article/what-is-the-point-of-christmas/</link>
+            <guid isPermaLink="true">https://spectator.com/article/what-is-the-point-of-christmas/</guid>
+            <dc:creator><![CDATA[Jide Ehizele]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[This Christmas, don’t take your parish church for granted]]></title>
             <description><![CDATA[Keeping the faith]]></description>
@@ -42,7 +106,7 @@
         </item>
         <item>
             <title><![CDATA[Britain is being risk-assessed to death]]></title>
-            <description><![CDATA[Spoilsport Britain]]></description>
+            <description><![CDATA[By Ameer Kotecha]]></description>
             <link>https://spectator.com/article/a-spokesman-droned-that-it-must-carefully-manage-growing-demands-on-the-charitys-resources-while-keeping-swimmers-safety-its-top-priority/</link>
             <guid isPermaLink="true">https://spectator.com/article/a-spokesman-droned-that-it-must-carefully-manage-growing-demands-on-the-charitys-resources-while-keeping-swimmers-safety-its-top-priority/</guid>
             <dc:creator><![CDATA[Ameer Kotecha]]></dc:creator>
@@ -66,13 +130,7 @@
         </item>
         <item>
             <title><![CDATA[Whatever happened to the Christmas No 1?]]></title>
-            <description><![CDATA[There are many Christmas traditions we no longer follow. The Elizabethans loved nothing more than Shoeing the Mare, a game that involved chasing some poor barefoot urchin around the village and attempting to force a pair of shoes on his feet. Then there was the Christmas Onion Love Test, where young women would wrap an onion in a handkerchief, sleeping with it under their pillow in the belief it would bring them a husband. And the Welsh loved nothing more than going from house to house, knocking on doors and whipping the arms of whoever answered with holly branches. The intention was to draw blood, which was considered very lucky.  
-
-
-
-
-
-Sadly – though maybe not for Welsh homeowners – these traditions disappeared long ago.]]></description>
+            <description><![CDATA[Claus for sadness]]></description>
             <link>https://spectator.com/article/whatever-happened-to-the-christmas-no-1/</link>
             <guid isPermaLink="true">https://spectator.com/article/whatever-happened-to-the-christmas-no-1/</guid>
             <dc:creator><![CDATA[Geoff Bagwell]]></dc:creator>
@@ -88,7 +146,7 @@ Sadly – though maybe not for Welsh homeowners – these traditions disappeared
         </item>
         <item>
             <title><![CDATA[How to spend Christmas alone]]></title>
-            <description><![CDATA[Splendid isolation]]></description>
+            <description><![CDATA[By Robin Ashenden]]></description>
             <link>https://spectator.com/article/how-to-spend-christmas-alone/</link>
             <guid isPermaLink="true">https://spectator.com/article/how-to-spend-christmas-alone/</guid>
             <dc:creator><![CDATA[Robin Ashenden]]></dc:creator>
@@ -96,7 +154,7 @@ Sadly – though maybe not for Welsh homeowners – these traditions disappeared
         </item>
         <item>
             <title><![CDATA[I’m spending Christmas with my iPad Dad]]></title>
-            <description><![CDATA[Silver surfers]]></description>
+            <description><![CDATA[By Arthur Reynolds]]></description>
             <link>https://spectator.com/article/is-my-father-online-more-than-i-am/</link>
             <guid isPermaLink="true">https://spectator.com/article/is-my-father-online-more-than-i-am/</guid>
             <dc:creator><![CDATA[Arthur Reynolds]]></dc:creator>
@@ -120,7 +178,7 @@ Sadly – though maybe not for Welsh homeowners – these traditions disappeared
         </item>
         <item>
             <title><![CDATA[Who killed television?]]></title>
-            <description><![CDATA[By Stephen Daisley]]></description>
+            <description><![CDATA[Screen fatigue]]></description>
             <link>https://spectator.com/article/in-my-childhood-home-and-no-doubt-millions-more-across-the-uk-the-festive-radio-times-was-the-inky-star-that-heralded-the-coming-of-christmas-television/</link>
             <guid isPermaLink="true">https://spectator.com/article/in-my-childhood-home-and-no-doubt-millions-more-across-the-uk-the-festive-radio-times-was-the-inky-star-that-heralded-the-coming-of-christmas-television/</guid>
             <dc:creator><![CDATA[Stephen Daisley]]></dc:creator>
@@ -128,7 +186,7 @@ Sadly – though maybe not for Welsh homeowners – these traditions disappeared
         </item>
         <item>
             <title><![CDATA[The beauty of Christmas Eve]]></title>
-            <description><![CDATA[Festive magic]]></description>
+            <description><![CDATA[By Druin Burch]]></description>
             <link>https://spectator.com/article/the-beauty-of-christmas-eve/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-beauty-of-christmas-eve/</guid>
             <dc:creator><![CDATA[Druin Burch]]></dc:creator>
@@ -136,7 +194,7 @@ Sadly – though maybe not for Welsh homeowners – these traditions disappeared
         </item>
         <item>
             <title><![CDATA[The Christmas I was kidnapped by Somali pirates]]></title>
-            <description><![CDATA[Bad tidings]]></description>
+            <description><![CDATA[By Colin Freeman]]></description>
             <link>https://spectator.com/article/the-christmas-i-was-kidnapped-by-somali-pirates/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-christmas-i-was-kidnapped-by-somali-pirates/</guid>
             <dc:creator><![CDATA[Colin Freeman]]></dc:creator>
@@ -256,7 +314,7 @@ Sadly – though maybe not for Welsh homeowners – these traditions disappeared
         </item>
         <item>
             <title><![CDATA[Is Santa a sex symbol?]]></title>
-            <description><![CDATA[Big Sack]]></description>
+            <description><![CDATA[By Andrew Watts]]></description>
             <link>https://spectator.com/article/is-santa-a-sex-symbol/</link>
             <guid isPermaLink="true">https://spectator.com/article/is-santa-a-sex-symbol/</guid>
             <dc:creator><![CDATA[Andrew Watts]]></dc:creator>
@@ -2188,7 +2246,7 @@ Philipp Stölzl has an answer, and it’s yellow: emoji yellow; the yellow of ac
         </item>
         <item>
             <title><![CDATA[When it comes to Christmas Day supper, there are no rules]]></title>
-            <description><![CDATA[By Ysenda Maxtone Graham]]></description>
+            <description><![CDATA[Notes on...]]></description>
             <link>https://spectator.com/article/when-it-comes-to-christmas-day-supper-there-are-no-rules/</link>
             <guid isPermaLink="true">https://spectator.com/article/when-it-comes-to-christmas-day-supper-there-are-no-rules/</guid>
             <dc:creator><![CDATA[Ysenda Maxtone Graham]]></dc:creator>
@@ -2236,7 +2294,7 @@ Philipp Stölzl has an answer, and it’s yellow: emoji yellow; the yellow of ac
         </item>
         <item>
             <title><![CDATA[‘He described the Finnish as deranged elk shaggers’: Christmas with Rod Liddle, by his children]]></title>
-            <description><![CDATA[Liddle Christmas]]></description>
+            <description><![CDATA[By Tyler, Wilder and Emmeline Liddle]]></description>
             <link>https://spectator.com/article/he-described-the-finnish-as-deranged-elk-shaggers-christmas-with-rod-liddle-by-his-children/</link>
             <guid isPermaLink="true">https://spectator.com/article/he-described-the-finnish-as-deranged-elk-shaggers-christmas-with-rod-liddle-by-his-children/</guid>
             <dc:creator><![CDATA[Tyler, Wilder and Emmeline Liddle]]></dc:creator>
@@ -3965,70 +4023,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <guid isPermaLink="true">https://spectator.com/article/banning-conversion-therapy-would-be-an-assault-on-our-freedoms/</guid>
             <dc:creator><![CDATA[Ed Shaw]]></dc:creator>
             <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why Quebec won’t swear loyalty to the King]]></title>
-            <description><![CDATA[By Jane Stannus]]></description>
-            <link>https://spectator.com/article/why-quebec-wont-swear-loyalty-to-the-king/</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-quebec-wont-swear-loyalty-to-the-king/</guid>
-            <dc:creator><![CDATA[Jane Stannus]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Boomers]]></title>
-            <description><![CDATA[By Anonymous]]></description>
-            <link>https://spectator.com/article/the-boomers/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-boomers/</guid>
-            <dc:creator><![CDATA[Anonymous]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The madness of cancelling Newcastle’s William Armstrong]]></title>
-            <description><![CDATA[Farewell to arms]]></description>
-            <link>https://spectator.com/article/the-madness-of-cancelling-newcastles-william-armstrong/?homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-madness-of-cancelling-newcastles-william-armstrong/?homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Eliot Wilson]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[John Swinney does not deserve an award]]></title>
-            <description><![CDATA[Scotland]]></description>
-            <link>https://spectator.com/article/john-swinney-does-not-deserve-an-award/?homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/john-swinney-does-not-deserve-an-award/?homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Stephen Daisley]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Oxford Union is full of snowflakes]]></title>
-            <description><![CDATA[Marriage debate]]></description>
-            <link>https://spectator.com/article/the-oxford-union-is-full-of-snowflakes/?homepage-tracking=magazine_minor-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-oxford-union-is-full-of-snowflakes/?homepage-tracking=magazine_minor-article-3</guid>
-            <dc:creator><![CDATA[Melanie McDonagh]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[It’s time for Argentina to forget about the Falklands]]></title>
-            <description><![CDATA[By Christopher Kennedy-Barnard]]></description>
-            <link>https://spectator.com/article/the-absurdity-of-argentinas-falklands-claim/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-absurdity-of-argentinas-falklands-claim/</guid>
-            <dc:creator><![CDATA[Christopher Kennedy-Barnard]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 19:21:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AI sceptics forget Charles Darwin at their peril]]></title>
-            <description><![CDATA[By Druin Burch]]></description>
-            <link>https://spectator.com/article/ai-sceptics-forget-charles-darwin-at-their-peril/</link>
-            <guid isPermaLink="true">https://spectator.com/article/ai-sceptics-forget-charles-darwin-at-their-peril/</guid>
-            <dc:creator><![CDATA[Druin Burch]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 11:10:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Three cheers for elective c-sections]]></title>
-            <description><![CDATA[By Zoe Strimpel]]></description>
-            <link>https://spectator.com/article/the-miracle-of-the-elective-c-section/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-miracle-of-the-elective-c-section/</guid>
-            <dc:creator><![CDATA[Zoe Strimpel]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 11:10:05 GMT</pubDate>
         </item>
     </channel>
 </rss>

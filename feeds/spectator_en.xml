@@ -4,13 +4,21 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 08:44:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 16:07:54 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 08:44:37 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 16:07:54 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[This was Charles’s most controversial Christmas speech yet]]></title>
+            <description><![CDATA[By Alexander Larman]]></description>
+            <link>https://spectator.com/article/this-was-charless-most-controversial-christmas-speech-yet/</link>
+            <guid isPermaLink="true">https://spectator.com/article/this-was-charless-most-controversial-christmas-speech-yet/</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 16:07:54 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Christmas behind the Iron Curtain]]></title>
-            <description><![CDATA[soviet tidings]]></description>
+            <description><![CDATA[Soviet tidings]]></description>
             <link>https://spectator.com/article/it-was-christmas-1973-the-temperature-was-above-freezing-and-the-pavements-were-clear-of-the-recent-snow/</link>
             <guid isPermaLink="true">https://spectator.com/article/it-was-christmas-1973-the-temperature-was-above-freezing-and-the-pavements-were-clear-of-the-recent-snow/</guid>
             <dc:creator><![CDATA[Robert Service]]></dc:creator>
@@ -58,7 +66,7 @@
         </item>
         <item>
             <title><![CDATA[J.K. Rowling’s haters can’t stand her popularity]]></title>
-            <description><![CDATA[By Gareth Roberts]]></description>
+            <description><![CDATA[Harry Potter]]></description>
             <link>https://spectator.com/article/j-k-rowlings-haters-cant-stand-her-popularity/</link>
             <guid isPermaLink="true">https://spectator.com/article/j-k-rowlings-haters-cant-stand-her-popularity/</guid>
             <dc:creator><![CDATA[Gareth Roberts]]></dc:creator>
@@ -178,7 +186,7 @@
         </item>
         <item>
             <title><![CDATA[Who killed television?]]></title>
-            <description><![CDATA[Screen fatigue]]></description>
+            <description><![CDATA[By Stephen Daisley]]></description>
             <link>https://spectator.com/article/in-my-childhood-home-and-no-doubt-millions-more-across-the-uk-the-festive-radio-times-was-the-inky-star-that-heralded-the-coming-of-christmas-television/</link>
             <guid isPermaLink="true">https://spectator.com/article/in-my-childhood-home-and-no-doubt-millions-more-across-the-uk-the-festive-radio-times-was-the-inky-star-that-heralded-the-coming-of-christmas-television/</guid>
             <dc:creator><![CDATA[Stephen Daisley]]></dc:creator>
@@ -4014,14 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/the-west-cant-allow-putin-to-dictate-peace-terms-in-ukraine/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-west-cant-allow-putin-to-dictate-peace-terms-in-ukraine/</guid>
             <dc:creator><![CDATA[Ted Jeffery]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Conversion is nothing to be afraid of]]></title>
-            <description><![CDATA[By Ed Shaw]]></description>
-            <link>https://spectator.com/article/banning-conversion-therapy-would-be-an-assault-on-our-freedoms/</link>
-            <guid isPermaLink="true">https://spectator.com/article/banning-conversion-therapy-would-be-an-assault-on-our-freedoms/</guid>
-            <dc:creator><![CDATA[Ed Shaw]]></dc:creator>
             <pubDate>Sun, 29 Nov 2026 08:17:13 GMT</pubDate>
         </item>
     </channel>

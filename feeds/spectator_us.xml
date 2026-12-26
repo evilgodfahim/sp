@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 01:56:13 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 07:59:55 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 01:56:13 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 07:59:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Shopping for Palestine]]></title>
+            <description><![CDATA[By Sam Kriss]]></description>
+            <link>https://spectator.com/article/shopping-for-palestine-illinois/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/shopping-for-palestine-illinois/?edition=us</guid>
+            <dc:creator><![CDATA[Sam Kriss]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 07:59:55 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Make room for Johann Sebastian Bach this Christmas]]></title>
             <description><![CDATA[By Heather Mac Donald]]></description>
@@ -4018,14 +4026,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/most-hated-man-liberal-america-cornell-michael-tracey/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
             <guid isPermaLink="true">https://spectator.com/article/most-hated-man-liberal-america-cornell-michael-tracey/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
             <dc:creator><![CDATA[Michael Tracey]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 11:51:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump has clearly been reading Seneca the Younger]]></title>
-            <description><![CDATA[Ancient and modern]]></description>
-            <link>https://spectator.com/article/trump-has-clearly-been-reading-seneca-the-younger/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/trump-has-clearly-been-reading-seneca-the-younger/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Peter Jones]]></dc:creator>
             <pubDate>Mon, 02 Nov 2026 11:51:44 GMT</pubDate>
         </item>
     </channel>

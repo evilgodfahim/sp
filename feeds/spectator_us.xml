@@ -4,10 +4,66 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 10:50:51 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 17:12:09 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 10:50:51 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The Josh Shapiro sexual harassment cover-up scandal is actually quite bad]]></title>
+            <description><![CDATA[By Amber Duke]]></description>
+            <link>https://spectator.com/article/the-josh-shapiro-sexual-harassment-cover-up-scandal-is-actually-quite-bad/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-josh-shapiro-sexual-harassment-cover-up-scandal-is-actually-quite-bad/?edition=us</guid>
+            <dc:creator><![CDATA[Amber Duke]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The mostly untold story of the brutalist Obama Presidential Center]]></title>
+            <description><![CDATA[By John Fund]]></description>
+            <link>https://spectator.com/article/mostly-untold-story-brutalist-obama-presidential-center/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/mostly-untold-story-brutalist-obama-presidential-center/?edition=us</guid>
+            <dc:creator><![CDATA[John Fund]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How America reinvented Christmas]]></title>
+            <description><![CDATA[’Tis the season]]></description>
+            <link>https://spectator.com/article/christmas-was-invented-by-america/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/christmas-was-invented-by-america/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Christopher Caldwell]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Composers’ homes – ranked]]></title>
+            <description><![CDATA[Arts]]></description>
+            <link>https://spectator.com/article/composers-homes-ranked/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/composers-homes-ranked/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Richard Bratby]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Are the young right to fear the future?]]></title>
+            <description><![CDATA[Prejudices]]></description>
+            <link>https://spectator.com/article/young-right-fear-future/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/young-right-fear-future/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Chilton Williamson, Jr.]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How I found comfort in discomfort]]></title>
+            <description><![CDATA[By Maddy Butcher]]></description>
+            <link>https://spectator.com/article/how-i-found-comfort-in-discomfort/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-i-found-comfort-in-discomfort/?edition=us</guid>
+            <dc:creator><![CDATA[Maddy Butcher]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The gentle genius of Britain’s greatest icon painter]]></title>
+            <description><![CDATA[By Mary Wakefield]]></description>
+            <link>https://spectator.com/article/the-gentle-genius-of-aidan-hart-britains-greatest-icon-painter/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-gentle-genius-of-aidan-hart-britains-greatest-icon-painter/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Mary Wakefield]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:09 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The Michael Jackson biopic ignores half his life]]></title>
             <description><![CDATA[By Alexander Larman]]></description>
@@ -3971,62 +4027,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/europe-right-turn-inevitable/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
             <dc:creator><![CDATA[Daniel McCarthy]]></dc:creator>
             <pubDate>Tue, 03 Nov 2026 11:29:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[‘We think you’re the best’ – the actors’ tribute to Michael Gambon]]></title>
-            <description><![CDATA[Books]]></description>
-            <link>https://spectator.com/article/we-think-youre-the-best-the-actors-tribute-to-michael-gambon/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/we-think-youre-the-best-the-actors-tribute-to-michael-gambon/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Oliver Soden]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 11:29:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The French economy is in a terrible state]]></title>
-            <description><![CDATA[By John Keiger]]></description>
-            <link>https://spectator.com/article/the-french-economy-is-in-a-terrible-state/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-french-economy-is-in-a-terrible-state/?edition=us</guid>
-            <dc:creator><![CDATA[John Keiger]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 11:29:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How politics became Jerry Springer]]></title>
-            <description><![CDATA[By Blake Neff]]></description>
-            <link>https://spectator.com/article/politics-became-jerry-springer/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/politics-became-jerry-springer/?edition=us</guid>
-            <dc:creator><![CDATA[Blake Neff]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 11:29:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[And my final prediction for the midterms is…]]></title>
-            <description><![CDATA[By Roger Kimball]]></description>
-            <link>https://spectator.com/article/and-my-final-prediction-for-the-midterms-is/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/and-my-final-prediction-for-the-midterms-is/?edition=us</guid>
-            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 11:29:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Farm Stand Test]]></title>
-            <description><![CDATA[By Joseph Bottum]]></description>
-            <link>https://spectator.com/article/the-farm-stand-test/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-farm-stand-test/?edition=us</guid>
-            <dc:creator><![CDATA[Joseph Bottum]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 21:08:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump is cynical and shocking about Ukraine – but is he also right?]]></title>
-            <description><![CDATA[By Owen Matthews]]></description>
-            <link>https://spectator.com/article/trump-is-cynical-and-shocking-about-ukraine-but-is-he-also-right/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/trump-is-cynical-and-shocking-about-ukraine-but-is-he-also-right/?edition=us</guid>
-            <dc:creator><![CDATA[Owen Matthews]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 21:08:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is the BBC so intent on sneering at America?]]></title>
-            <description><![CDATA[By Stephen Pollard]]></description>
-            <link>https://spectator.com/article/why-is-the-bbc-so-intent-on-sneering-at-america/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-is-the-bbc-so-intent-on-sneering-at-america/?edition=us</guid>
-            <dc:creator><![CDATA[Stephen Pollard]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 21:08:03 GMT</pubDate>
         </item>
     </channel>
 </rss>

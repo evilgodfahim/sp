@@ -4,10 +4,26 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 10:50:59 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 17:12:13 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 10:50:59 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 17:12:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Why Serbia’s students are wary of Brussels]]></title>
+            <description><![CDATA[By Patrick Gibbons]]></description>
+            <link>https://spectator.com/article/why-serbias-students-are-wary-of-brussels/</link>
+            <guid isPermaLink="true">https://spectator.com/article/why-serbias-students-are-wary-of-brussels/</guid>
+            <dc:creator><![CDATA[Patrick Gibbons]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is Scouse exceptionalism racist?]]></title>
+            <description><![CDATA[By Eliot Wilson]]></description>
+            <link>https://spectator.com/article/is-scouse-exceptionalism-racist/</link>
+            <guid isPermaLink="true">https://spectator.com/article/is-scouse-exceptionalism-racist/</guid>
+            <dc:creator><![CDATA[Eliot Wilson]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 17:12:13 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Such fun!]]></title>
             <description><![CDATA[By A.N. Wilson]]></description>
@@ -41,7 +57,7 @@
             <pubDate>Sun, 27 Dec 2026 10:50:58 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Are Muslims warming on Christmas?]]></title>
+            <title><![CDATA[Why did the Maldives ban Christmas?]]></title>
             <description><![CDATA[By Kunwar Khuldune Shahid]]></description>
             <link>https://spectator.com/article/are-muslims-warming-on-christmas/</link>
             <guid isPermaLink="true">https://spectator.com/article/are-muslims-warming-on-christmas/</guid>
@@ -4006,22 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/has-zelensky-gone-too-far/</link>
             <guid isPermaLink="true">https://spectator.com/article/has-zelensky-gone-too-far/</guid>
             <dc:creator><![CDATA[Svitlana Morenets]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Andy Burnham: ‘Everyone benefits from the BBC’]]></title>
-            <description><![CDATA[By Steerpike]]></description>
-            <link>https://spectator.com/article/andy-burnham-everyone-benefits-from-the-bbc/</link>
-            <guid isPermaLink="true">https://spectator.com/article/andy-burnham-everyone-benefits-from-the-bbc/</guid>
-            <dc:creator><![CDATA[Steerpike]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The trouble with children reading for pleasure]]></title>
-            <description><![CDATA[By Joanna Williams]]></description>
-            <link>https://spectator.com/article/the-trouble-with-children-reading-for-pleasure/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-trouble-with-children-reading-for-pleasure/</guid>
-            <dc:creator><![CDATA[Joanna Williams]]></dc:creator>
             <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
         </item>
     </channel>

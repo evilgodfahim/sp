@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 03:34:33 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 10:50:51 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 03:34:33 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 10:50:51 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The Michael Jackson biopic ignores half his life]]></title>
+            <description><![CDATA[By Alexander Larman]]></description>
+            <link>https://spectator.com/article/michael-jackson-is-christlike-in-new-biopic/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/michael-jackson-is-christlike-in-new-biopic/?edition=us</guid>
+            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 10:50:51 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Staten Island is the perfect place to spend Christmas]]></title>
             <description><![CDATA[By Richard Bratby]]></description>
@@ -4018,14 +4026,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/why-is-the-bbc-so-intent-on-sneering-at-america/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/why-is-the-bbc-so-intent-on-sneering-at-america/?edition=us</guid>
             <dc:creator><![CDATA[Stephen Pollard]]></dc:creator>
-            <pubDate>Mon, 02 Nov 2026 21:08:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Event: Socialism in the City]]></title>
-            <description><![CDATA[By The Spectator]]></description>
-            <link>https://spectator.com/article/event-socialism-in-the-city/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/event-socialism-in-the-city/?edition=us</guid>
-            <dc:creator><![CDATA[The Spectator]]></dc:creator>
             <pubDate>Mon, 02 Nov 2026 21:08:03 GMT</pubDate>
         </item>
     </channel>

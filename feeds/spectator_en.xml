@@ -4,13 +4,29 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 09:03:27 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 20:29:02 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 20:29:02 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[What will Trump and Rubio do next in Cuba?]]></title>
+            <description><![CDATA[By Freddy Gray]]></description>
+            <link>https://spectator.com/article/trump-rubio-next-cuba-strikes/</link>
+            <guid isPermaLink="true">https://spectator.com/article/trump-rubio-next-cuba-strikes/</guid>
+            <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 20:29:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Will the US strikes on Cuba lead to regime change?]]></title>
+            <description><![CDATA[Attack]]></description>
+            <link>https://spectator.com/article/will-the-us-strikes-on-cuba-lead-to-regime-change/</link>
+            <guid isPermaLink="true">https://spectator.com/article/will-the-us-strikes-on-cuba-lead-to-regime-change/</guid>
+            <dc:creator><![CDATA[Nigel Jones]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 20:29:02 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[How Argentina fell for the Falklands myth]]></title>
-            <description><![CDATA[By Christopher Kennedy-Barnard]]></description>
+            <description><![CDATA[Promised land]]></description>
             <link>https://spectator.com/article/how-argentina-fell-for-the-falklands-myth/</link>
             <guid isPermaLink="true">https://spectator.com/article/how-argentina-fell-for-the-falklands-myth/</guid>
             <dc:creator><![CDATA[Christopher Kennedy-Barnard]]></dc:creator>
@@ -66,7 +82,7 @@
         </item>
         <item>
             <title><![CDATA[Is Scouse exceptionalism racist?]]></title>
-            <description><![CDATA[Doin' me 'ed in]]></description>
+            <description><![CDATA[By Eliot Wilson]]></description>
             <link>https://spectator.com/article/is-scouse-exceptionalism-racist/</link>
             <guid isPermaLink="true">https://spectator.com/article/is-scouse-exceptionalism-racist/</guid>
             <dc:creator><![CDATA[Eliot Wilson]]></dc:creator>
@@ -154,7 +170,7 @@
         </item>
         <item>
             <title><![CDATA[Why Russia wouldn’t extend the Christmas ceasefire]]></title>
-            <description><![CDATA[No peace]]></description>
+            <description><![CDATA[By Mark Galeotti]]></description>
             <link>https://spectator.com/article/why-russia-wouldnt-extend-the-christmas-ceasefire/</link>
             <guid isPermaLink="true">https://spectator.com/article/why-russia-wouldnt-extend-the-christmas-ceasefire/</guid>
             <dc:creator><![CDATA[Mark Galeotti]]></dc:creator>
@@ -4006,22 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/can-the-civil-service-be-fixed/</link>
             <guid isPermaLink="true">https://spectator.com/article/can-the-civil-service-be-fixed/</guid>
             <dc:creator><![CDATA[Ameer Kotecha]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why doesn’t free speech apply to anti-abortion Christians?]]></title>
-            <description><![CDATA[Buffer zones]]></description>
-            <link>https://spectator.com/article/why-doesnt-free-speech-apply-to-anti-abortion-christians/</link>
-            <guid isPermaLink="true">https://spectator.com/article/why-doesnt-free-speech-apply-to-anti-abortion-christians/</guid>
-            <dc:creator><![CDATA[Ross Clark]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[At the Liaison Committee, Burnham forgot how to speak]]></title>
-            <description><![CDATA[Uhhhh]]></description>
-            <link>https://spectator.com/article/burnham-forgets-how-to-speak-at-the-liaison-committee/</link>
-            <guid isPermaLink="true">https://spectator.com/article/burnham-forgets-how-to-speak-at-the-liaison-committee/</guid>
-            <dc:creator><![CDATA[Max Jeffery]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
         </item>
     </channel>

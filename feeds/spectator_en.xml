@@ -4,10 +4,58 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 01:50:58 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 09:03:27 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 01:50:58 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[How Argentina fell for the Falklands myth]]></title>
+            <description><![CDATA[By Christopher Kennedy-Barnard]]></description>
+            <link>https://spectator.com/article/how-argentina-fell-for-the-falklands-myth/</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-argentina-fell-for-the-falklands-myth/</guid>
+            <dc:creator><![CDATA[Christopher Kennedy-Barnard]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What broken Birmingham says about Britain]]></title>
+            <description><![CDATA[By Patrick West]]></description>
+            <link>https://spectator.com/article/birmingham-is-run-by-hypocrites/</link>
+            <guid isPermaLink="true">https://spectator.com/article/birmingham-is-run-by-hypocrites/</guid>
+            <dc:creator><![CDATA[Patrick West]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The dark truth about Readers’ Wives]]></title>
+            <description><![CDATA[Top shelf]]></description>
+            <link>https://spectator.com/article/the-dark-truth-about-readers-wives/</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-dark-truth-about-readers-wives/</guid>
+            <dc:creator><![CDATA[Bethany Elliott]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Being posh is cool again]]></title>
+            <description><![CDATA[Rah resistance]]></description>
+            <link>https://spectator.com/article/being-posh-is-cool-again/</link>
+            <guid isPermaLink="true">https://spectator.com/article/being-posh-is-cool-again/</guid>
+            <dc:creator><![CDATA[Alys Denby]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[I fear I’m becoming a foodbank regular]]></title>
+            <description><![CDATA[No life]]></description>
+            <link>https://spectator.com/article/i-fear-im-becoming-a-foodbank-regular/</link>
+            <guid isPermaLink="true">https://spectator.com/article/i-fear-im-becoming-a-foodbank-regular/</guid>
+            <dc:creator><![CDATA[Lloyd Evans]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[No one in Texas is mourning Trump’s downfall]]></title>
+            <description><![CDATA[Letter from US]]></description>
+            <link>https://spectator.com/article/no-one-in-texas-is-mourning-trumps-downfall/?homepage-tracking=high_density-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/no-one-in-texas-is-mourning-trumps-downfall/?homepage-tracking=high_density-article-3</guid>
+            <dc:creator><![CDATA[Michael Moorcock]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:03:27 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Why Serbia’s students are wary of Brussels]]></title>
             <description><![CDATA[By Patrick Gibbons]]></description>
@@ -18,7 +66,7 @@
         </item>
         <item>
             <title><![CDATA[Is Scouse exceptionalism racist?]]></title>
-            <description><![CDATA[By Eliot Wilson]]></description>
+            <description><![CDATA[Doin' me 'ed in]]></description>
             <link>https://spectator.com/article/is-scouse-exceptionalism-racist/</link>
             <guid isPermaLink="true">https://spectator.com/article/is-scouse-exceptionalism-racist/</guid>
             <dc:creator><![CDATA[Eliot Wilson]]></dc:creator>
@@ -58,7 +106,7 @@
         </item>
         <item>
             <title><![CDATA[Why did the Maldives ban Christmas?]]></title>
-            <description><![CDATA[By Kunwar Khuldune Shahid]]></description>
+            <description><![CDATA[Crackdown]]></description>
             <link>https://spectator.com/article/are-muslims-warming-on-christmas/</link>
             <guid isPermaLink="true">https://spectator.com/article/are-muslims-warming-on-christmas/</guid>
             <dc:creator><![CDATA[Kunwar Khuldune Shahid]]></dc:creator>
@@ -90,7 +138,7 @@
         </item>
         <item>
             <title><![CDATA[How to reprimand other people’s children]]></title>
-            <description><![CDATA[By Flora Watkins]]></description>
+            <description><![CDATA[Seen and not heard]]></description>
             <link>https://spectator.com/article/how-to-reprimand-other-peoples-children/</link>
             <guid isPermaLink="true">https://spectator.com/article/how-to-reprimand-other-peoples-children/</guid>
             <dc:creator><![CDATA[Flora Watkins]]></dc:creator>
@@ -106,7 +154,7 @@
         </item>
         <item>
             <title><![CDATA[Why Russia wouldn’t extend the Christmas ceasefire]]></title>
-            <description><![CDATA[By Mark Galeotti]]></description>
+            <description><![CDATA[No peace]]></description>
             <link>https://spectator.com/article/why-russia-wouldnt-extend-the-christmas-ceasefire/</link>
             <guid isPermaLink="true">https://spectator.com/article/why-russia-wouldnt-extend-the-christmas-ceasefire/</guid>
             <dc:creator><![CDATA[Mark Galeotti]]></dc:creator>
@@ -2477,8 +2525,8 @@ Philipp Stölzl has an answer, and it’s yellow: emoji yellow; the yellow of ac
             <pubDate>Thu, 10 Dec 2026 11:00:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[‘Ideology inevitably leads to disaster’: Robert Harris on his fascination with how power works]]></title>
-            <description><![CDATA[By Michael Gove]]></description>
+            <title><![CDATA[Robert Harris on his fascination with how power works]]></title>
+            <description><![CDATA[‘Ideology inevitably leads to disaster’]]></description>
             <link>https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/</link>
             <guid isPermaLink="true">https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/</guid>
             <dc:creator><![CDATA[Michael Gove]]></dc:creator>
@@ -3975,54 +4023,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <guid isPermaLink="true">https://spectator.com/article/burnham-forgets-how-to-speak-at-the-liaison-committee/</guid>
             <dc:creator><![CDATA[Max Jeffery]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Confessions of a benefits claimant]]></title>
-            <description><![CDATA[Dole diary]]></description>
-            <link>https://spectator.com/article/confessions-of-a-benefits-claimant/</link>
-            <guid isPermaLink="true">https://spectator.com/article/confessions-of-a-benefits-claimant/</guid>
-            <dc:creator><![CDATA[Fraser Hudghton]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is Elon Musk really a Hollywood villain?]]></title>
-            <description><![CDATA[No sacred cows]]></description>
-            <link>https://spectator.com/article/is-elon-musk-really-a-hollywood-villain/?homepage-tracking=high_density-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/is-elon-musk-really-a-hollywood-villain/?homepage-tracking=high_density-article-1</guid>
-            <dc:creator><![CDATA[Toby Young]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Where’s the Guernica of the Ukraine war?]]></title>
-            <description><![CDATA[Cinema]]></description>
-            <link>https://spectator.com/article/wheres-the-guernica-of-the-ukraine-war/?homepage-tracking=high_density-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/wheres-the-guernica-of-the-ukraine-war/?homepage-tracking=high_density-article-2</guid>
-            <dc:creator><![CDATA[Owen Matthews]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[It’s hard to take Lucy Worsley seriously]]></title>
-            <description><![CDATA[Television]]></description>
-            <link>https://spectator.com/article/its-hard-to-take-lucy-worsley-seriously/?homepage-tracking=high_density-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/its-hard-to-take-lucy-worsley-seriously/?homepage-tracking=high_density-article-3</guid>
-            <dc:creator><![CDATA[James Walton]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Spain’s turn to the right solve the country’s woes?]]></title>
-            <description><![CDATA[Election]]></description>
-            <link>https://spectator.com/article/can-spains-turn-to-the-right-solve-the-countrys-woes/</link>
-            <guid isPermaLink="true">https://spectator.com/article/can-spains-turn-to-the-right-solve-the-countrys-woes/</guid>
-            <dc:creator><![CDATA[Jim Lawley]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Has Zelensky gone too far?]]></title>
-            <description><![CDATA[By Svitlana Morenets]]></description>
-            <link>https://spectator.com/article/has-zelensky-gone-too-far/</link>
-            <guid isPermaLink="true">https://spectator.com/article/has-zelensky-gone-too-far/</guid>
-            <dc:creator><![CDATA[Svitlana Morenets]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 17:51:58 GMT</pubDate>
         </item>
     </channel>
 </rss>

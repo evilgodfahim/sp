@@ -4,10 +4,34 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 03:19:44 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 11:51:55 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 29 Dec 2026 03:19:44 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 11:51:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Marla Maples’s divine purpose]]></title>
+            <description><![CDATA[By Marla Maples]]></description>
+            <link>https://spectator.com/article/marla-mapless-divine-purpose/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/marla-mapless-divine-purpose/?edition=us</guid>
+            <dc:creator><![CDATA[Marla Maples]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 11:51:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why were 2000s movies so hypersexual?]]></title>
+            <description><![CDATA[By Nicky Otis Smith]]></description>
+            <link>https://spectator.com/article/why-were-2000s-movies-so-hypersexual/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/why-were-2000s-movies-so-hypersexual/?edition=us</guid>
+            <dc:creator><![CDATA[Nicky Otis Smith]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 11:51:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Cuban regime is not innocent]]></title>
+            <description><![CDATA[By Melissa Ford]]></description>
+            <link>https://spectator.com/article/the-cuban-regime-is-not-innocent/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-cuban-regime-is-not-innocent/?edition=us</guid>
+            <dc:creator><![CDATA[Melissa Ford]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 11:51:55 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[What the Odyssey means to America]]></title>
             <description><![CDATA[By Peter Wood]]></description>
@@ -386,7 +410,11 @@
         </item>
         <item>
             <title><![CDATA[Michael Jackson and Justin Bieber owe it all to Frankie Valli]]></title>
-            <description><![CDATA[By Paul Burke]]></description>
+            <description><![CDATA[I’ve always been creeped out by boy sopranos. I’m sure I’m not alone. It’s always at this time of the year that one of them will catch us off guard. If we happen to see a cathedral choir performing carols, there’ll almost certainly be a soaring solo from one of these peculiar creatures. It’s that pure piercing, slightly inhuman clarity that I always find so disturbing. And it’s all the more chilling if you don't turn away in time and you see the strange-looking seraph from whom it comes.
+
+
+
+But while I shiver when I hear that kind of voice emanating from a boy, I never mind it emanating from a grown man. Frankie Valli, who died yesterday aged 92, was the master.]]></description>
             <link>https://spectator.com/article/michael-jackson-and-justin-bieber-owe-it-all-to-frankie-valli/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/michael-jackson-and-justin-bieber-owe-it-all-to-frankie-valli/?edition=us</guid>
             <dc:creator><![CDATA[Paul Burke]]></dc:creator>
@@ -4002,30 +4030,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/europe-right-turn-inevitable/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/europe-right-turn-inevitable/?edition=us</guid>
             <dc:creator><![CDATA[Daniel McCarthy]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Meet the divorce evangelists]]></title>
-            <description><![CDATA[By Peachy Keenan]]></description>
-            <link>https://spectator.com/article/meet-divorce-evangelists/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/meet-divorce-evangelists/?edition=us</guid>
-            <dc:creator><![CDATA[Peachy Keenan]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A history of Napoleon’s marshals has all the dash and vigor of a cavalry charge]]></title>
-            <description><![CDATA[By Philip Mansel]]></description>
-            <link>https://spectator.com/article/a-history-of-napoleons-marshals-has-all-the-dash-and-vigour-of-a-cavalry-charge/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/a-history-of-napoleons-marshals-has-all-the-dash-and-vigour-of-a-cavalry-charge/?edition=us</guid>
-            <dc:creator><![CDATA[Philip Mansel]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is Britain stoking conflict with Russia?]]></title>
-            <description><![CDATA[By Peter Hitchens]]></description>
-            <link>https://spectator.com/article/generals-must-not-dictate-our-foreign-policy/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/generals-must-not-dictate-our-foreign-policy/?edition=us</guid>
-            <dc:creator><![CDATA[Peter Hitchens]]></dc:creator>
             <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
         </item>
     </channel>

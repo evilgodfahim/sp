@@ -4,10 +4,26 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 20:28:57 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 03:19:44 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 20:28:57 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 03:19:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[What the Odyssey means to America]]></title>
+            <description><![CDATA[By Peter Wood]]></description>
+            <link>https://spectator.com/article/odyssey-adaptations-translations-jack-london/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/odyssey-adaptations-translations-jack-london/?edition=us</guid>
+            <dc:creator><![CDATA[Peter Wood]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 03:19:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What’s wrong with the West?]]></title>
+            <description><![CDATA[By Rob Henderson and Theodore Dalrymple]]></description>
+            <link>https://spectator.com/article/whats-wrong-with-the-west/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/whats-wrong-with-the-west/?edition=us</guid>
+            <dc:creator><![CDATA[Rob Henderson and Theodore Dalrymple]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 03:19:44 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[No one could doubt the authenticity of B. Traven’s adventure stories]]></title>
             <description><![CDATA[By D.J. Taylor]]></description>
@@ -4010,22 +4026,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/generals-must-not-dictate-our-foreign-policy/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/generals-must-not-dictate-our-foreign-policy/?edition=us</guid>
             <dc:creator><![CDATA[Peter Hitchens]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The RA’s triumphant new exhibition]]></title>
-            <description><![CDATA[By Robin Simon]]></description>
-            <link>https://spectator.com/article/the-ras-triumphant-new-exhibition/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-ras-triumphant-new-exhibition/?edition=us</guid>
-            <dc:creator><![CDATA[Robin Simon]]></dc:creator>
-            <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Opera’s obsession with the Eastern bloc]]></title>
-            <description><![CDATA[By Richard Bratby]]></description>
-            <link>https://spectator.com/article/operas-obsession-with-the-eastern-bloc/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/operas-obsession-with-the-eastern-bloc/?edition=us</guid>
-            <dc:creator><![CDATA[Richard Bratby]]></dc:creator>
             <pubDate>Tue, 03 Nov 2026 18:51:20 GMT</pubDate>
         </item>
     </channel>

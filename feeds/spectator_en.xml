@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 20:29:02 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 03:19:50 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 20:29:02 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 03:19:50 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[What we all have in common on the cancer ward]]></title>
+            <description><![CDATA[By David Lovibond]]></description>
+            <link>https://spectator.com/article/what-we-all-have-in-common-on-the-cancer-ward/</link>
+            <guid isPermaLink="true">https://spectator.com/article/what-we-all-have-in-common-on-the-cancer-ward/</guid>
+            <dc:creator><![CDATA[David Lovibond]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 03:19:50 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[What will Trump and Rubio do next in Cuba?]]></title>
             <description><![CDATA[By Freddy Gray]]></description>
@@ -4014,14 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/why-australia-scrapped-its-first-work-from-home-laws/</link>
             <guid isPermaLink="true">https://spectator.com/article/why-australia-scrapped-its-first-work-from-home-laws/</guid>
             <dc:creator><![CDATA[Terry Barnes]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can the Civil Service be fixed?]]></title>
-            <description><![CDATA[By Ameer Kotecha]]></description>
-            <link>https://spectator.com/article/can-the-civil-service-be-fixed/</link>
-            <guid isPermaLink="true">https://spectator.com/article/can-the-civil-service-be-fixed/</guid>
-            <dc:creator><![CDATA[Ameer Kotecha]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 08:10:22 GMT</pubDate>
         </item>
     </channel>

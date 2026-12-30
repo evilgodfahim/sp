@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 19:25:54 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 01:01:26 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 29 Dec 2026 19:25:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:01:26 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Cuba is a lovesick country]]></title>
+            <description><![CDATA[By Ruaridh Nicoll]]></description>
+            <link>https://spectator.com/article/cuba-is-a-lovesick-country/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/cuba-is-a-lovesick-country/?edition=us</guid>
+            <dc:creator><![CDATA[Ruaridh Nicoll]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 01:01:26 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[What’s it like to get sick in Cuba?]]></title>
             <description><![CDATA[By Ruaridh Nicoll]]></description>
@@ -4022,14 +4030,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/indeed-corruption-stupid-2026-midterms/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/indeed-corruption-stupid-2026-midterms/?edition=us</guid>
             <dc:creator><![CDATA[John Fund]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:40:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump has united America – against him]]></title>
-            <description><![CDATA[By Jacob Heilbrunn]]></description>
-            <link>https://spectator.com/article/trump-united-america-against-him/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/trump-united-america-against-him/?edition=us</guid>
-            <dc:creator><![CDATA[Jacob Heilbrunn]]></dc:creator>
             <pubDate>Wed, 04 Nov 2026 12:40:52 GMT</pubDate>
         </item>
     </channel>

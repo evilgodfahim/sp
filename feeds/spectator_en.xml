@@ -4,13 +4,29 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 16:42:44 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 22:35:35 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 16:42:44 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 22:35:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Sturgeon in hot water with police (again)]]></title>
+            <title><![CDATA[Kiran Kaur must be deported]]></title>
+            <description><![CDATA[By Tom Slater]]></description>
+            <link>https://spectator.com/article/kiran-kaur-must-be-deported/</link>
+            <guid isPermaLink="true">https://spectator.com/article/kiran-kaur-must-be-deported/</guid>
+            <dc:creator><![CDATA[Tom Slater]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 22:35:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Labour punishes pleb pretender]]></title>
             <description><![CDATA[By Steerpike]]></description>
+            <link>https://spectator.com/article/labour-punishes-pleb-pretender/</link>
+            <guid isPermaLink="true">https://spectator.com/article/labour-punishes-pleb-pretender/</guid>
+            <dc:creator><![CDATA[Steerpike]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 22:35:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sturgeon in hot water with police (again)]]></title>
+            <description><![CDATA[Scotland]]></description>
             <link>https://spectator.com/article/sturgeon-in-hot-water-with-police-again/</link>
             <guid isPermaLink="true">https://spectator.com/article/sturgeon-in-hot-water-with-police-again/</guid>
             <dc:creator><![CDATA[Steerpike]]></dc:creator>
@@ -34,7 +50,7 @@
         </item>
         <item>
             <title><![CDATA[We’re losing the war on public transport noise]]></title>
-            <description><![CDATA[By John Sturgis]]></description>
+            <description><![CDATA[Speaker menace]]></description>
             <link>https://spectator.com/article/were-losing-the-war-on-public-transport-noise/</link>
             <guid isPermaLink="true">https://spectator.com/article/were-losing-the-war-on-public-transport-noise/</guid>
             <dc:creator><![CDATA[John Sturgis]]></dc:creator>
@@ -42,7 +58,7 @@
         </item>
         <item>
             <title><![CDATA[The countryside doesn’t need to be inclusive]]></title>
-            <description><![CDATA[By Ameer Kotecha]]></description>
+            <description><![CDATA[Rural racism]]></description>
             <link>https://spectator.com/article/the-countryside-doesnt-need-to-be-inclusive/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-countryside-doesnt-need-to-be-inclusive/</guid>
             <dc:creator><![CDATA[Ameer Kotecha]]></dc:creator>
@@ -50,7 +66,7 @@
         </item>
         <item>
             <title><![CDATA[Labour’s secret small boat shame]]></title>
-            <description><![CDATA[By Stephen Daisley]]></description>
+            <description><![CDATA[Border crossings]]></description>
             <link>https://spectator.com/article/labours-secret-small-boat-shame/</link>
             <guid isPermaLink="true">https://spectator.com/article/labours-secret-small-boat-shame/</guid>
             <dc:creator><![CDATA[Stephen Daisley]]></dc:creator>
@@ -58,7 +74,7 @@
         </item>
         <item>
             <title><![CDATA[King Charles gave the best speech of 2026]]></title>
-            <description><![CDATA[Gift of the gab]]></description>
+            <description><![CDATA[By Lawrence Bernstein]]></description>
             <link>https://spectator.com/article/king-charles-gave-the-best-speech-of-2026/</link>
             <guid isPermaLink="true">https://spectator.com/article/king-charles-gave-the-best-speech-of-2026/</guid>
             <dc:creator><![CDATA[Lawrence Bernstein]]></dc:creator>
@@ -114,7 +130,7 @@
         </item>
         <item>
             <title><![CDATA[Marine Le Pen is the most popular woman in France]]></title>
-            <description><![CDATA[France]]></description>
+            <description><![CDATA[By Gavin Mortimer]]></description>
             <link>https://spectator.com/article/marine-le-pen-is-the-most-popular-woman-in-france/</link>
             <guid isPermaLink="true">https://spectator.com/article/marine-le-pen-is-the-most-popular-woman-in-france/</guid>
             <dc:creator><![CDATA[Gavin Mortimer]]></dc:creator>
@@ -130,7 +146,7 @@
         </item>
         <item>
             <title><![CDATA[We must be free to criticise Islam]]></title>
-            <description><![CDATA[Society]]></description>
+            <description><![CDATA[By Brendan O’Neill]]></description>
             <link>https://spectator.com/article/we-must-be-free-to-criticise-islam/</link>
             <guid isPermaLink="true">https://spectator.com/article/we-must-be-free-to-criticise-islam/</guid>
             <dc:creator><![CDATA[Brendan O’Neill]]></dc:creator>
@@ -4006,22 +4022,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <link>https://spectator.com/article/the-question-the-pro-abortion-movement-needs-to-answer/?homepage-tracking=magazine-article-2</link>
             <guid isPermaLink="true">https://spectator.com/article/the-question-the-pro-abortion-movement-needs-to-answer/?homepage-tracking=magazine-article-2</guid>
             <dc:creator><![CDATA[Charles Moore]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 08:31:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Kemi Badenoch get the candidates she wants?]]></title>
-            <description><![CDATA[Politics]]></description>
-            <link>https://spectator.com/article/can-kemi-badenoch-get-the-election-candidates-she-wants/?homepage-tracking=magazine-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/can-kemi-badenoch-get-the-election-candidates-she-wants/?homepage-tracking=magazine-article-3</guid>
-            <dc:creator><![CDATA[James Heale]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 08:31:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Just bring back human beings]]></title>
-            <description><![CDATA[The Wiki Man]]></description>
-            <link>https://spectator.com/article/just-bring-back-human-beings/?homepage-tracking=magazine-article-4</link>
-            <guid isPermaLink="true">https://spectator.com/article/just-bring-back-human-beings/?homepage-tracking=magazine-article-4</guid>
-            <dc:creator><![CDATA[Rory Sutherland]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 08:31:00 GMT</pubDate>
         </item>
     </channel>

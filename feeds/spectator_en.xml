@@ -4,10 +4,34 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 08:50:11 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 16:42:44 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 08:50:11 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 16:42:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Sturgeon in hot water with police (again)]]></title>
+            <description><![CDATA[By Steerpike]]></description>
+            <link>https://spectator.com/article/sturgeon-in-hot-water-with-police-again/</link>
+            <guid isPermaLink="true">https://spectator.com/article/sturgeon-in-hot-water-with-police-again/</guid>
+            <dc:creator><![CDATA[Steerpike]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 16:42:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is the world waking up to the birth rates crisis?]]></title>
+            <description><![CDATA[By Ross Clark]]></description>
+            <link>https://spectator.com/article/is-the-world-waking-up-to-the-birth-rates-crisis/</link>
+            <guid isPermaLink="true">https://spectator.com/article/is-the-world-waking-up-to-the-birth-rates-crisis/</guid>
+            <dc:creator><![CDATA[Ross Clark]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 16:42:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is the countryside racist?]]></title>
+            <description><![CDATA[By Andrew Tettenborn]]></description>
+            <link>https://spectator.com/article/is-the-countryside-racist-2/</link>
+            <guid isPermaLink="true">https://spectator.com/article/is-the-countryside-racist-2/</guid>
+            <dc:creator><![CDATA[Andrew Tettenborn]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 16:42:44 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[We’re losing the war on public transport noise]]></title>
             <description><![CDATA[By John Sturgis]]></description>
@@ -3999,30 +4023,6 @@ There is little to smile about, however, in Britain’s increasingly fraught rel
             <guid isPermaLink="true">https://spectator.com/article/just-bring-back-human-beings/?homepage-tracking=magazine-article-4</guid>
             <dc:creator><![CDATA[Rory Sutherland]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 08:31:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Elizabeth Holmes and the perils of Greek-washing]]></title>
-            <description><![CDATA[By Harry Mount]]></description>
-            <link>https://spectator.com/article/when-will-tech-bros-stop-greek-washing/</link>
-            <guid isPermaLink="true">https://spectator.com/article/when-will-tech-bros-stop-greek-washing/</guid>
-            <dc:creator><![CDATA[Harry Mount]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 06:21:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Unlike Netflix, Jane Austen knew who her protagonists were]]></title>
-            <description><![CDATA[By Poppie Platt]]></description>
-            <link>https://spectator.com/article/unlike-netflix-jane-austen-knew-who-her-protagonists-were/</link>
-            <guid isPermaLink="true">https://spectator.com/article/unlike-netflix-jane-austen-knew-who-her-protagonists-were/</guid>
-            <dc:creator><![CDATA[Poppie Platt]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 06:21:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Michael Caine blew the bloody doors off]]></title>
-            <description><![CDATA[By Alexander Larman]]></description>
-            <link>https://spectator.com/article/michael-caine-blew-the-bloody-doors-off/</link>
-            <guid isPermaLink="true">https://spectator.com/article/michael-caine-blew-the-bloody-doors-off/</guid>
-            <dc:creator><![CDATA[Alexander Larman]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 06:21:58 GMT</pubDate>
         </item>
     </channel>
 </rss>

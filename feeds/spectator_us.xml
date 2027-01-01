@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 09:02:36 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 17:50:13 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 09:02:36 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 17:50:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The truth about the Democratic base]]></title>
+            <description><![CDATA[By James Johnson]]></description>
+            <link>https://spectator.com/article/the-truth-about-the-democratic-base/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/the-truth-about-the-democratic-base/?edition=us</guid>
+            <dc:creator><![CDATA[James Johnson]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 17:50:13 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[How I found comfort in discomfort]]></title>
             <description><![CDATA[Letter from Arizona]]></description>
@@ -4022,14 +4030,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/could-democrats-bring-an-end-to-the-iran-war/?edition=us</link>
             <guid isPermaLink="true">https://spectator.com/article/could-democrats-bring-an-end-to-the-iran-war/?edition=us</guid>
             <dc:creator><![CDATA[Daniel DePetris]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 20:09:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Abdul El-Sayed and the dawn of American sectarianism]]></title>
-            <description><![CDATA[By Louis Sarkozy]]></description>
-            <link>https://spectator.com/article/abdul-el-sayed-and-the-dawn-of-american-sectarianism/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/abdul-el-sayed-and-the-dawn-of-american-sectarianism/?edition=us</guid>
-            <dc:creator><![CDATA[Louis Sarkozy]]></dc:creator>
             <pubDate>Wed, 04 Nov 2026 20:09:07 GMT</pubDate>
         </item>
     </channel>

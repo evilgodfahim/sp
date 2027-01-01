@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 17:50:17 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 23:01:20 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 17:50:17 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 23:01:20 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Greta Thunberg has become toxic to the climate movement]]></title>
+            <description><![CDATA[By Ross Clark]]></description>
+            <link>https://spectator.com/article/greta-thunberg-has-become-toxic-to-the-climate-movement/</link>
+            <guid isPermaLink="true">https://spectator.com/article/greta-thunberg-has-become-toxic-to-the-climate-movement/</guid>
+            <dc:creator><![CDATA[Ross Clark]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 23:01:19 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The year that Israel stopped the rockets]]></title>
             <description><![CDATA[By Jonathan Sacerdoti]]></description>
@@ -4020,14 +4028,6 @@ DOMINIC CUMMINGS: Steve, the whole world is talking about AI now, but you were t
             <link>https://spectator.com/article/the-lib-dems-are-remarkably-ignorant-about-ai/</link>
             <guid isPermaLink="true">https://spectator.com/article/the-lib-dems-are-remarkably-ignorant-about-ai/</guid>
             <dc:creator><![CDATA[James Hanson]]></dc:creator>
-            <pubDate>Fri, 04 Dec 2026 15:34:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The MCB’s disturbing response to the Charity Commission]]></title>
-            <description><![CDATA[By Andrew Gilligan]]></description>
-            <link>https://spectator.com/article/the-mcbs-disturbing-response-to-the-charity-commission/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-mcbs-disturbing-response-to-the-charity-commission/</guid>
-            <dc:creator><![CDATA[Andrew Gilligan]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 15:34:04 GMT</pubDate>
         </item>
     </channel>

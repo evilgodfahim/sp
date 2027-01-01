@@ -4,10 +4,50 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 19:16:05 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 01:01:59 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 19:16:05 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 01:01:59 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[How I found comfort in discomfort]]></title>
+            <description><![CDATA[Letter from Arizona]]></description>
+            <link>https://spectator.com/article/how-i-found-comfort-in-discomfort/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
+            <guid isPermaLink="true">https://spectator.com/article/how-i-found-comfort-in-discomfort/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
+            <dc:creator><![CDATA[Maddy Butcher]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 01:01:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The year the Trump regime changed]]></title>
+            <description><![CDATA[Regime changed]]></description>
+            <link>https://spectator.com/article/this-is-the-year-trump-changed/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
+            <guid isPermaLink="true">https://spectator.com/article/this-is-the-year-trump-changed/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
+            <dc:creator><![CDATA[Spectator Editorial]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 01:01:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Christmas with Rod Liddle, by his children]]></title>
+            <description><![CDATA[By Tyler, Wilder and Emmeline Liddle]]></description>
+            <link>https://spectator.com/article/he-described-the-finnish-as-deranged-elk-shaggers-christmas-with-rod-liddle-by-his-children/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/he-described-the-finnish-as-deranged-elk-shaggers-christmas-with-rod-liddle-by-his-children/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
+            <dc:creator><![CDATA[Tyler, Wilder and Emmeline Liddle]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 01:01:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Was Cormac McCarthy the greatest writer of our times?]]></title>
+            <description><![CDATA[Lone star]]></description>
+            <link>https://spectator.com/article/cormac-mccarthy-greatest-writer-times/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
+            <guid isPermaLink="true">https://spectator.com/article/cormac-mccarthy-greatest-writer-times/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
+            <dc:creator><![CDATA[Chilton Williamson, Jr.]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 01:01:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump will not be welcomed as Cuba’s liberator]]></title>
+            <description><![CDATA[By Ross Clark]]></description>
+            <link>https://spectator.com/article/trump-will-not-be-welcomed-as-cubas-liberator/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/trump-will-not-be-welcomed-as-cubas-liberator/?edition=us</guid>
+            <dc:creator><![CDATA[Ross Clark]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 01:01:59 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Help! I’ve got fence envy]]></title>
             <description><![CDATA[By Gage Klipper]]></description>
@@ -3991,46 +4031,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <guid isPermaLink="true">https://spectator.com/article/abdul-el-sayed-and-the-dawn-of-american-sectarianism/?edition=us</guid>
             <dc:creator><![CDATA[Louis Sarkozy]]></dc:creator>
             <pubDate>Wed, 04 Nov 2026 20:09:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is this the end of the American Experiment?]]></title>
-            <description><![CDATA[By Roger Kimball]]></description>
-            <link>https://spectator.com/article/is-this-the-end-of-the-american-experiment/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/is-this-the-end-of-the-american-experiment/?edition=us</guid>
-            <dc:creator><![CDATA[Roger Kimball]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 20:09:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Democrats vs AI]]></title>
-            <description><![CDATA[By Geoffrey Cain]]></description>
-            <link>https://spectator.com/article/democrats-vs-ai-trump-tech-donors/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/democrats-vs-ai-trump-tech-donors/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
-            <dc:creator><![CDATA[Geoffrey Cain]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:40:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How politics became Jerry Springer]]></title>
-            <description><![CDATA[Bad blood]]></description>
-            <link>https://spectator.com/article/politics-became-jerry-springer/?edition=us&amp;homepage-tracking=magazine_minor-article-1</link>
-            <guid isPermaLink="true">https://spectator.com/article/politics-became-jerry-springer/?edition=us&amp;homepage-tracking=magazine_minor-article-1</guid>
-            <dc:creator><![CDATA[Blake Neff]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:40:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[My friend the anarchist]]></title>
-            <description><![CDATA[Local life]]></description>
-            <link>https://spectator.com/article/my-friend-anarchist-john-gardner/?edition=us&amp;homepage-tracking=magazine_minor-article-2</link>
-            <guid isPermaLink="true">https://spectator.com/article/my-friend-anarchist-john-gardner/?edition=us&amp;homepage-tracking=magazine_minor-article-2</guid>
-            <dc:creator><![CDATA[Bill Kauffman]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:40:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Europe’s right turn is inevitable]]></title>
-            <description><![CDATA[Europe]]></description>
-            <link>https://spectator.com/article/europe-right-turn-inevitable/?edition=us&amp;homepage-tracking=magazine_minor-article-3</link>
-            <guid isPermaLink="true">https://spectator.com/article/europe-right-turn-inevitable/?edition=us&amp;homepage-tracking=magazine_minor-article-3</guid>
-            <dc:creator><![CDATA[Daniel McCarthy]]></dc:creator>
-            <pubDate>Wed, 04 Nov 2026 12:40:52 GMT</pubDate>
         </item>
     </channel>
 </rss>

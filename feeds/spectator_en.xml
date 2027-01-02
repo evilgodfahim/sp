@@ -4,10 +4,18 @@
         <description><![CDATA[Latest articles from The Spectator (EN edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 23:01:20 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 04:10:24 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 23:01:20 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 04:10:24 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Brigitte Bardot, Meghan Markle and the death of the femme fatale]]></title>
+            <description><![CDATA[By Julie Burchill]]></description>
+            <link>https://spectator.com/article/brigitte-bardot-meghan-markle-and-the-death-of-the-femme-fatale/</link>
+            <guid isPermaLink="true">https://spectator.com/article/brigitte-bardot-meghan-markle-and-the-death-of-the-femme-fatale/</guid>
+            <dc:creator><![CDATA[Julie Burchill]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 04:10:24 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Greta Thunberg has become toxic to the climate movement]]></title>
             <description><![CDATA[By Ross Clark]]></description>
@@ -4020,14 +4028,6 @@ DOMINIC CUMMINGS: Steve, the whole world is talking about AI now, but you were t
             <link>https://spectator.com/article/bolshie-unfiltered-highly-online-inside-restore-conference/</link>
             <guid isPermaLink="true">https://spectator.com/article/bolshie-unfiltered-highly-online-inside-restore-conference/</guid>
             <dc:creator><![CDATA[James Heale]]></dc:creator>
-            <pubDate>Fri, 04 Dec 2026 15:34:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Lib Dems are remarkably ignorant about AI]]></title>
-            <description><![CDATA[By James Hanson]]></description>
-            <link>https://spectator.com/article/the-lib-dems-are-remarkably-ignorant-about-ai/</link>
-            <guid isPermaLink="true">https://spectator.com/article/the-lib-dems-are-remarkably-ignorant-about-ai/</guid>
-            <dc:creator><![CDATA[James Hanson]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 15:34:04 GMT</pubDate>
         </item>
     </channel>

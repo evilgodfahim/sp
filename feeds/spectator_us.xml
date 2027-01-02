@@ -4,10 +4,26 @@
         <description><![CDATA[Latest articles from The Spectator (US edition)]]></description>
         <link>https://spectator.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 04:10:20 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 11:51:36 GMT</lastBuildDate>
         <atom:link href="https://spectator.com" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 02 Jan 2027 04:10:20 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 11:51:36 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[How Boston became the cradle of American children’s literature]]></title>
+            <description><![CDATA[By Lara Prendergast]]></description>
+            <link>https://spectator.com/article/boston-became-cradle-american-children-literature/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/boston-became-cradle-american-children-literature/?edition=us</guid>
+            <dc:creator><![CDATA[Lara Prendergast]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 11:51:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why Trump has quadrupled down in Iran]]></title>
+            <description><![CDATA[By Freddy Gray]]></description>
+            <link>https://spectator.com/article/why-trump-has-quadrupled-down-on-war-in-iran/?edition=us</link>
+            <guid isPermaLink="true">https://spectator.com/article/why-trump-has-quadrupled-down-on-war-in-iran/?edition=us</guid>
+            <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 11:51:36 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Cornell and the myth of pre-Sexual Revolution America]]></title>
             <description><![CDATA[By Katherine Dee]]></description>
@@ -4014,22 +4030,6 @@ As it was, Governor DeSantis’s Florida was an almost solitary bright spot in t
             <link>https://spectator.com/article/presidency-jd-vance-lose/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</link>
             <guid isPermaLink="true">https://spectator.com/article/presidency-jd-vance-lose/?edition=us&amp;homepage-tracking=magazine_minor-featured-1</guid>
             <dc:creator><![CDATA[Spectator Editorial]]></dc:creator>
-            <pubDate>Thu, 05 Nov 2026 16:57:51 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What do the midterms mean for 2028?]]></title>
-            <description><![CDATA[By Charles Lipson]]></description>
-            <link>https://spectator.com/article/what-do-the-midterms-mean-for-2028/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/what-do-the-midterms-mean-for-2028/?edition=us</guid>
-            <dc:creator><![CDATA[Charles Lipson]]></dc:creator>
-            <pubDate>Thu, 05 Nov 2026 16:57:51 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[After Trump, the deluge]]></title>
-            <description><![CDATA[By Freddy Gray]]></description>
-            <link>https://spectator.com/article/donald-trumps-leadership-has-become-a-colossal-wreck/?edition=us</link>
-            <guid isPermaLink="true">https://spectator.com/article/donald-trumps-leadership-has-become-a-colossal-wreck/?edition=us</guid>
-            <dc:creator><![CDATA[Freddy Gray]]></dc:creator>
             <pubDate>Thu, 05 Nov 2026 16:57:51 GMT</pubDate>
         </item>
     </channel>
